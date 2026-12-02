@@ -1,0 +1,1367 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- APP METADATA -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="app_name">InteractiveChecklists</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- COMMON ACTIONS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_ok">Đồng ý</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_open">Mở</string>
+    <string name="action_reset">Đặt lại</string>
+    <string name="action_export">Xuất</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_refresh">Làm mới</string>
+    <string name="action_add">Thêm</string>
+    <string name="action_remove">Gỡ bỏ</string>
+    <string name="action_create">Tạo</string>
+    <string name="action_copy">Sao chép</string>
+    <string name="action_clear">Xóa</string>
+    <string name="action_yes">Có</string>
+    <string name="action_search">Tìm kiếm</string>
+    <string name="action_expand">Mở rộng</string>
+    <string name="action_collapse">Thu gọn</string>
+    <string name="action_dark_mode">Chế độ tối</string>
+    <string name="action_light_mode">Chế độ sáng</string>  
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- NAVIGATION & UI ELEMENTS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="nav_settings">Cài đặt</string>
+    <string name="nav_my_files">Tệp của tôi</string>
+    <string name="nav_file_list">Danh sách tệp</string>
+    <string name="nav_expand">Mở rộng</string>
+    <string name="nav_collapse">Thu gọn</string>
+    <string name="nav_up">Lên một cấp</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- FILE OPERATIONS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="file_import">Nhập tệp</string>
+    <string name="file_add">Thêm tệp</string>
+    <string name="file_delete">Xóa tệp?</string>
+    <string name="file_delete_confirm">Bạn có chắc muốn xóa \"%1$s\"?</string>
+    <string name="file_no_files">Không có tệp nào</string>
+    <string name="file_category">Danh mục</string>
+    <string name="file_single">Tệp</string>
+    <string name="file_plural">Tệp</string>
+    <string name="file_open">Mở tệp</string>
+    <string name="open_internal_viewer">Mở trình xem tích hợp</string>
+    <string name="file_open_folders">Mở thư mục</string>
+    <string name="file_unsupported_format">Định dạng tệp không được hỗ trợ: .%1$s\nHỗ trợ: .md, .markdown</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- TABS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="tab_new">Thẻ mới</string>
+    <string name="tab_close">Đóng thẻ</string>
+    <string name="tab_previous">Thẻ trước</string>
+    <string name="tab_next">Thẻ tiếp theo</string>
+    <string name="tab_switch">Chuyển thẻ</string>
+    <string name="tab_no_tabs">Không có thẻ nào</string>
+    <string name="tab_no_open_tabs">Không có thẻ nào đang mở</string>
+    <string name="tab_open_tabs">Các thẻ đang mở</string>
+    <string name="tab_recently_used">Đã dùng gần đây</string>
+    <string name="tab_all_tabs">Tất cả thẻ (%1$d)</string>
+    <string name="tab_page_number">Trang %1$d</string>
+    <string name="tab_active">Đang hoạt động</string>
+    <string name="aviation_map_tab_title">Bản đồ hàng không</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- TAGS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="tag_edit">Chỉnh sửa nhãn</string>
+    <string name="tag_move">Di chuyển</string>
+    <string name="tag_custom">Nhãn tùy chỉnh</string>
+    <string name="tag_add_custom">Thêm nhãn tùy chỉnh</string>
+    <string name="tag_clear_all">Xóa tất cả</string>
+    <string name="tag_filter_any">Bất kỳ</string>
+    <string name="tag_filter_all">Tất cả</string>
+    <string name="tag_selected">Nhãn đã chọn:</string>
+    <string name="tag_available">Nhãn có sẵn:</string>
+    <string name="tag_filter_by">Lọc theo nhãn:</string>
+    <string name="tag_startup">Khởi động</string>
+    <string name="tag_start">Bắt đầu</string>
+    <string name="tag_navigation">Dẫn đường</string>
+    <string name="tag_landing">Hạ cánh</string>
+    <string name="tag_combat">Chiến đấu</string>
+    <string name="tag_takeoff">Cất cánh</string>
+    <string name="tag_taxi">Lăn</string>
+    <string name="tag_preflight">Trước chuyến bay</string>
+    <string name="tag_postflight">Sau chuyến bay</string>
+    <string name="tag_more_count">+%1$d nhãn khác</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- COMMON -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="common_ellipsis">...</string>
+    <string name="common_empty">Trống</string>
+    <string name="common_loading">Đang tải...</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- CHECKLIST & MARKDOWN -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="checklist_title">Danh sách kiểm tra</string>
+    <string name="checklist_error_loading">Lỗi khi tải: %1$s</string>
+    <string name="checklist_error_unknown">Lỗi không xác định</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- PDF VIEWER -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="pdf_error_loading">Lỗi khi tải PDF: %1$s</string>
+    <string name="pdf_use_unified_viewer">Vui lòng dùng UnifiedViewerScreen cho tệp PDF</string>
+    <string name="pdf_drawing">Bản vẽ</string>
+    <string name="pdf_eraser">Tẩy</string>
+    <string name="pdf_view">Xem</string>
+    <string name="pdf_width">Độ rộng:</string>
+    <string name="pdf_width_label">Độ rộng:</string>
+    <string name="pdf_highlight">Tô sáng</string>
+    <string name="pdf_highlight_page">Đánh dấu trang</string>
+    <string name="pdf_shortcut_create">Tạo lối tắt</string>
+    <string name="pdf_shortcut_dialog_title">Tạo lối tắt</string>
+    <string name="pdf_shortcut_dialog_message">Tạo lối tắt đến trang %1$d</string>
+    <string name="pdf_shortcut_name_label">Tên lối tắt</string>
+    <string name="pdf_shortcut_name_format">%1$s - Trang %2$d</string>
+    <string name="pdf_link_to_quick_note">Liên kết với ghi chú nhanh</string>
+    <string name="pdf_marked">Đã đánh dấu</string>
+    <string name="pdf_outline">Mục lục</string>
+    <string name="pdf_sharpen">Làm sắc nét</string>
+    <string name="pdf_invert_colors">Đảo màu</string>
+    <string name="pdf_draw">Vẽ</string>
+    <string name="pdf_marker">Bút dạ</string>
+    <string name="pdf_hint_draw">Vẽ</string>
+    <string name="pdf_hint_undo">Hoàn tác</string>
+    <string name="pdf_hint_save">Lưu</string>
+    <string name="pdf_hint_eraser">Tẩy</string>
+    <string name="pdf_brush_type_eraser">Tẩy</string>
+    <string name="pdf_brush_type_highlight">Tô sáng</string>
+    <string name="pdf_brush_type_special">Đặc biệt</string>
+    <string name="pdf_brush_type_draw">Vẽ</string>
+    <string name="pdf_brush_type_view">Xem</string>
+    <string name="pdf_sharpness_label">Độ sắc nét:</string>
+    <string name="pdf_sharpen_label">Làm sắc nét: %1$s%%</string>
+    <string name="pdf_hint_pen">Bút</string>
+    <string name="pdf_hint_marker">Bút dạ</string>
+    <string name="pdf_hint_special">Đặc biệt</string>
+    <string name="pdf_outline_title">Mục lục</string>
+    <string name="pdf_toc_title">Mục lục</string>
+    <string name="pdf_unnamed_outline_item">Chưa đặt tên</string>
+    <string name="quick_notes_default_title_notes">Ghi chú</string>
+    <string name="parser_default_general">Chung</string>
+    <string name="parser_default_checklist">Danh sách kiểm tra</string>
+    <string name="pdf_link">Liên kết</string>
+    <string name="pdf_show_text">Hiện văn bản</string>
+    <string name="pdf_delete_all_title">Xóa tất cả bản vẽ?</string>
+    <string name="pdf_delete_all_message">Bạn có chắc muốn xóa vĩnh viễn tất cả bản vẽ/chú thích trên trang này?</string>
+    <string name="pdf_zoom_out">Thu nhỏ</string>
+    <string name="pdf_zoom_in">Phóng to</string>
+    <string name="pdf_apply_to_current_page">Áp dụng cho trang hiện tại</string>
+    <string name="pdf_page_prefix">Trang </string>
+    <string name="pdf_pen">Bút</string>
+    <string name="pdf_special_brush">Bút vẽ đặc biệt</string>
+    <string name="pdf_eraser_label">Tẩy:</string>
+    <string name="pdf_reset_zoom">Đặt lại mức thu phóng</string>
+    <string name="pdf_no_chapters">Không tìm thấy chương nào. Hiển thị danh sách trang thay thế.</string>
+    <string name="pdf_search_chapters">Tìm kiếm chương</string>
+    <string name="pdf_text">Văn bản PDF</string>
+    <string name="pdf_no_text_on_page">Không tìm thấy văn bản trên trang này.</string>
+    <string name="pdf_clipboard_label">Văn bản PDF</string>
+    <string name="pdf_hide_toolbar">Ẩn thanh công cụ</string>
+    <string name="pdf_show_toolbar">Hiện thanh công cụ</string>
+    <string name="pdf_page_progress">Trang %1$d/%2$d</string>
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- BROWSE & NAVIGATION -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="browse_path_label">Đường dẫn:</string>
+    <string name="browse_path_separator">/</string>
+    <string name="browse_default_location">Tài nguyên</string>
+    <string name="cd_folder">thư mục</string>
+    <string name="cd_file">tệp</string>
+    <string name="cd_close">Đóng</string>
+    <string name="cd_change_folder">Đổi thư mục</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_outline">Mục lục</string>
+    <string name="cd_sharpen">Làm sắc nét</string>
+    <string name="cd_invert_colors">Đảo màu</string>
+    <string name="cd_draw">Vẽ</string>
+    <string name="cd_marker">Bút dạ</string>
+    <string name="cd_highlight_page">Đánh dấu trang</string>
+    <string name="cd_link">Liên kết</string>
+    <string name="cd_show_text">Hiện văn bản</string>
+    <string name="cd_undo">Hoàn tác</string>
+    <string name="cd_zoom_out">Thu nhỏ</string>
+    <string name="cd_zoom_in">Phóng to</string>
+    <string name="cd_eraser">Tẩy</string>
+    <string name="cd_pen">Bút</string>
+    <string name="cd_link_to_quick_note">Liên kết với ghi chú nhanh</string>
+    <string name="cd_clear">Xóa</string>
+    <string name="pdf_shortcut">Lối tắt</string>
+    <string name="shortcuts_title">Lối tắt</string>
+    <string name="cd_file_list">Danh sách tệp</string>
+    <string name="cd_datapad">DataPad</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- QUICK ACCESS & NOTES -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="quick_access_title">Truy cập nhanh</string>
+    <string name="quick_notes_title">Ghi chú nhanh</string>
+    <string name="quick_notes_search_placeholder">Tìm kiếm ghi chú…</string>
+    <string name="quick_notes_new_note">Ghi chú mới</string>
+    <string name="quick_notes_rename_title">Đổi tên ghi chú</string>
+    <string name="quick_notes_title_label">Tiêu đề</string>
+    <string name="quick_notes_pin_document">Ghim tài liệu</string>
+    <string name="quick_notes_callsign_label">Hô hiệu</string>
+    <string name="quick_notes_com1_label">COM1</string>
+    <string name="quick_notes_com2_label">COM2</string>
+    <string name="quick_notes_fm">FM</string>
+    <string name="quick_notes_am">AM</string>
+    <string name="quick_notes_mode_normal">Thông thường</string>
+    <string name="quick_notes_mode_markdown">Markdown</string>
+    <string name="quick_notes_field_text">Văn bản</string>
+    <string name="quick_notes_field_numbers">Số</string>
+    <string name="quick_notes_field_frequency">Tần số</string>
+    <string name="quick_notes_field_coordinates">Tọa độ</string>
+    <string name="quick_notes_field_flight_state">Trạng thái bay</string>
+    <string name="quick_notes_field_time">Thời gian</string>
+    <string name="quick_notes_field_draw">Vẽ</string>
+    <string name="quick_notes_status_label">Trạng thái</string>
+    <string name="quick_notes_opacity_label">Độ mờ: %1$d%% (tối thiểu 25%%)</string>
+    <string name="quick_notes_section_flight_info">Thông tin chuyến bay</string>
+    <string name="quick_notes_editor_markdown">Trình soạn thảo Markdown</string>
+    <string name="quick_notes_editor_note">Ghi chú</string>
+    <string name="quick_notes_mode_normal_chip">Thông thường</string>
+    <string name="quick_notes_mode_markdown_chip">Markdown</string>
+    <string name="quick_notes_markdown_placeholder">Trình soạn thảo Markdown\n\nLiên kết: [Văn bản](internal://open?file=...)\n**In đậm**, *In nghiêng*</string>
+    <string name="quick_notes_placeholder">Viết ghi chú của bạn tại đây…</string>
+    <string name="quick_notes_empty_state">Ghi chú trống</string>
+    <string name="quick_notes_empty_hint">Dùng ô nhập nhanh bên dưới</string>
+    <string name="quick_notes_untitled">Chưa có tiêu đề</string>
+    <string name="quick_notes_delete_confirm">Nhấn lần nữa để xóa</string>
+    <string name="text_empty">(trống)</string>
+    <string name="common_placeholder_dash">-</string>
+    <string name="greeting_hello">Xin chào %1$s!</string>
+    <string name="quick_notes_new_button">Mới</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- FORMATS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="format_time_hh_mm_ss">HH:mm:ss</string>
+    <string name="quick_notes_com_prefix">COM:</string>
+    <string name="quick_notes_coord_template">N       E      </string>
+    <string name="quick_notes_flight_template">Độ cao: FL    / Tốc độ:     / HDG:    </string>
+    <string name="quick_notes_coord_format">N %1$s E %2$s</string>
+    <string name="quick_notes_alt_prefix">Độ cao: FL </string>
+    <string name="quick_notes_speed_separator"> / Tốc độ: </string>
+    <string name="quick_notes_hdg_separator"> / HDG: </string>
+    <string name="quick_notes_coord_placeholder">Nhập số (ví dụ: 481234 cho N48°12\'34\")</string>
+    <string name="quick_notes_freq_placeholder">Ví dụ: 122.500</string>
+    <string name="quick_notes_time_placeholder">Ví dụ: 14:30</string>
+    <string name="quick_notes_numbers_placeholder">Nhập số…</string>
+    <string name="quick_notes_flight_placeholder">Nhập số (ví dụ: 020000250090 cho FL20000/250kt/HDG090)</string>
+    <string name="quick_notes_text_placeholder">Thêm văn bản…</string>
+    <string name="quick_notes_drawing_saved">Đã lưu bản vẽ</string>
+    <string name="quick_notes_no_active_note">Không có ghi chú nào đang mở để lưu bản vẽ</string>
+    <string name="quick_notes_draw_button">Vẽ</string>
+    <string name="quick_notes_erase_button">Tẩy</string>
+    <string name="quick_notes_not_saved">Chưa lưu</string>
+    <string name="quick_notes_saved">Đã lưu</string>
+    <string name="quick_notes_count_singular">ghi chú</string>
+    <string name="quick_notes_count_plural">ghi chú</string>
+    <string name="cd_add">Thêm</string>
+    <string name="cd_list_view">Dạng danh sách</string>
+    <string name="cd_grid_view">Dạng lưới</string>
+    <string name="quick_notes_default_title">Ghi chú của tôi</string>
+    <string name="quick_notes_new_note_title">Ghi chú mới</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- FLIGHT STATUS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="flight_status_idle">Không hoạt động</string>
+    <string name="flight_status_startup">Khởi động</string>
+    <string name="flight_status_taxi">Lăn</string>
+    <string name="flight_status_holding">Bay chờ</string>
+    <string name="flight_status_start_navigation">Bắt đầu dẫn đường</string>
+    <string name="flight_status_navigation">Dẫn đường</string>
+    <string name="flight_status_landing">Hạ cánh</string>
+    <string name="flight_status_shutdown">Tắt máy</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- MAPS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="map_center_on_aircraft">Căn giữa theo máy bay</string>
+    <string name="map_layers">Lớp bản đồ</string>
+    <string name="map_layers_dialog_title">Lớp bản đồ</string>
+    <string name="map_follow_system_theme">Theo giao diện hệ thống</string>
+    <string name="map_openstreetmap">OpenStreetMap</string>
+    <string name="map_topographic">Địa hình</string>
+    <string name="map_satellite">Vệ tinh (USGS)</string>
+    <string name="map_dark">Bản đồ tối</string>
+    <string name="map_aircraft_position">Vị trí máy bay</string>
+    <string name="map_waiting_for_data">Đang chờ dữ liệu…</string>
+    <string name="map_no_datapad_connection">⚠ Chưa kết nối DataPad - Không có vị trí trên bản đồ</string>
+    <string name="map_waiting_for_valid_position">ℹ Đang chờ dữ liệu vị trí hợp lệ…</string>
+    <string name="map_auto_centering_active">🎯 Tự động căn giữa</string>
+    <string name="map_auto_centering_off">Tự động căn giữa</string>
+    <string name="map_auto_center_enabled">🎯 Tự động căn giữa</string>
+    <string name="map_auto_center_disabled">Tự động căn giữa</string>
+    <string name="map_tip_lock_screen">Mẹo: chạm biểu tượng khóa để xem các vùng khác trên bản đồ</string>
+    <string name="map_tip_tap_lock">Mẹo: chạm biểu tượng khóa để xem các vùng khác trên bản đồ</string>
+    <string name="settings_clear_map_cache">Xóa bộ nhớ đệm bản đồ</string>
+    <string name="settings_clear_map_cache_explain">Xóa các ô bản đồ đã tải xuống và lưu trên thiết bị (bộ nhớ đệm osmdroid). Chỉ dùng khi bạn muốn giải phóng dung lượng hoặc buộc tải lại.</string>
+    <string name="settings_clear_map_cache_title">Xóa bộ nhớ đệm bản đồ?</string>
+    <string name="settings_clear_map_cache_message">Thao tác này sẽ xóa tất cả ô bản đồ đã tải xuống (bộ nhớ đệm osmdroid). Tiếp tục?</string>
+    <string name="msg_map_cache_cleared">Đã xóa bộ nhớ đệm bản đồ</string>
+    <string name="msg_map_cache_clear_failed">Không thể xóa bộ nhớ đệm bản đồ: %1$s</string>
+
+    <!-- MAP DB WIPE/REIMPORT -->
+    <string name="settings_wipe_map_db_title">Xóa &amp; nhập lại CSDL bản đồ</string>
+    <string name="settings_wipe_map_db_explain">Xóa cơ sở dữ liệu bản đồ nội bộ và nhập lại map_data.db được đóng gói trong tài nguyên ứng dụng. Dùng để làm mới các điểm đánh dấu và chi tiết bản đồ.</string>
+    <string name="settings_wipe_map_db_button">Xóa &amp; nhập lại map_data.db</string>
+    <string name="settings_wipe_map_db_confirm_title">Nhập lại cơ sở dữ liệu bản đồ?</string>
+    <string name="settings_wipe_map_db_confirm_message">Thao tác này sẽ xóa cơ sở dữ liệu bản đồ nội bộ và nhập lại cơ sở dữ liệu đi kèm ứng dụng. Ứng dụng sẽ khởi động lại để tải lại dữ liệu bản đồ. Tiếp tục?</string>
+    <string name="msg_map_db_reimported">Đã nhập lại cơ sở dữ liệu bản đồ — đang khởi động lại…</string>
+    <string name="msg_map_db_reimport_failed">Không thể nhập lại CSDL bản đồ: %1$s</string>
+    <string name="map_select_layer">Chọn lớp bản đồ:</string>
+    <string name="map_aviation_charts_note">Lưu ý: Bản đồ hàng không khu vực cần được cấu hình thêm. Xem docs/technical/AVIATION_MAPS.md</string>
+    <string name="map_note_aviation_charts">Lưu ý: Bản đồ hàng không khu vực cần được cấu hình thêm. Xem docs/technical/AVIATION_MAPS.md</string>
+    <string name="map_aviation_map">Bản đồ hàng không</string>
+    <string name="map_overlays">Lớp phủ bản đồ</string>
+    <string name="map_overlays_dialog_title">Lớp phủ bản đồ</string>
+    <string name="map_compass">La bàn</string>
+    <string name="map_compass_description">Hiển thị chỉ báo hướng bay có tâm tại máy bay (độ)</string>
+    <string name="map_range_rings">Vòng cự ly</string>
+    <string name="map_range_rings_description">Các vòng cự ly đồng tâm (1/2/5 NM và theo tỷ lệ) để ước tính khoảng cách</string>
+    <string name="map_range_rings_max_label">Cự ly tối đa: %1$d NM</string>
+    <string name="map_range_rings_max_description">Bán kính tối đa của vòng cự ly (hải lý). Trượt để tăng số lượng/phạm vi các vòng (1..500 NM).</string>
+    <string name="marker_snippet_fmt">Độ cao: %1$d ft | Tốc độ: %2$d kts | Hướng bay: %3$d°</string>
+    <string name="marker_pilot_fmt">Phi công: %1$s</string>
+    <string name="msg_map_db_backup_created">Đã tạo bản sao lưu CSDL bản đồ: %1$s</string>
+    <string name="settings_internal_db_version">Phiên bản CSDL nội bộ: %1$d</string>
+    <string name="settings_asset_db_version">Phiên bản CSDL đi kèm (tài nguyên): %1$d</string>
+
+    <string name="map_objects_transparency_label">Độ trong suốt: %1$d%%</string>
+    <string name="map_objects_title">Đối tượng trên bản đồ</string>
+    <string name="map_group_airports">✈ Sân bay</string>
+    <string name="map_group_waypoints">📍 Điểm dẫn đường</string>
+    <string name="map_group_blufor_units">🔵 Đơn vị BLUFOR</string>
+    <string name="map_group_opfor_units">🔴 Đơn vị OPFOR</string>
+    <string name="map_group_neutral_units">⚪ Đơn vị trung lập</string>
+    <string name="map_group_targets">🎯 Mục tiêu</string>
+    <string name="map_group_threats">⚠ Mối đe dọa</string>
+    <string name="map_group_other">📌 Khác</string>
+    <string name="tab_map_details">Chi tiết</string>
+    <string name="tab_map_markers_count">Điểm đánh dấu (%1$d)</string>
+    <string name="tab_map_routes_count">Lộ trình (%1$d)</string>
+    <string name="map_objects_no_marker_selected">Chưa chọn điểm đánh dấu</string>
+    <string name="map_objects_no_markers_yet">Chưa có điểm đánh dấu nào</string>
+    <string name="map_create_route_from_group">Tạo lộ trình từ nhóm</string>
+    <string name="map_objects_no_routes_yet">Chưa có lộ trình nào</string>
+    <string name="map_create_new_route">Tạo lộ trình mới</string>
+    <string name="map_edit_waypoints">Chỉnh sửa điểm dẫn đường</string>
+    <string name="map_set_route">Đặt lộ trình</string>
+    <string name="map_action_edit">Chỉnh sửa</string>
+    <string name="map_move_marker">Di chuyển điểm đánh dấu</string>
+    <string name="map_action_move">Di chuyển</string>
+    <string name="map_center_on_map">Căn giữa trên bản đồ</string>
+    <string name="map_action_center">Căn giữa</string>
+    <string name="map_delete_marker_title">Xóa điểm đánh dấu</string>
+    <string name="map_delete_marker_confirm">Bạn có chắc muốn xóa \'%1$s\'? Thao tác này không thể hoàn tác.</string>
+    <string name="map_edit_marker_title">Chỉnh sửa điểm đánh dấu</string>
+    <string name="map_basic_information">Thông tin cơ bản</string>
+    <string name="map_name_label">Tên *</string>
+    <string name="map_latitude_label">Vĩ độ *</string>
+    <string name="map_longitude_label">Kinh độ *</string>
+    <string name="map_type_label">Loại *</string>
+    <string name="map_type_placeholder">airport, waypoint, tactical_military, v.v.</string>
+    <string name="map_coalition_label">Phe</string>
+    <string name="map_coalition_placeholder">blufor, opfor, neutral</string>
+    <string name="map_description_label">Mô tả</string>
+    <string name="map_nato_military_symbol_title">Ký hiệu quân sự NATO</string>
+    <string name="map_symbol_entity_label">Đối tượng ký hiệu</string>
+    <string name="map_symbol_entity_placeholder">equipment_mortar, aircraft_fighter, v.v.</string>
+    <string name="map_symbol_set_label">Bộ ký hiệu</string>
+    <string name="map_symbol_set_placeholder">ground_unit, equipment, v.v.</string>
+    <string name="map_size_label">Quy mô</string>
+    <string name="map_size_placeholder">squad, platoon, v.v.</string>
+    <string name="map_affiliation_label">Quan hệ địch–ta</string>
+    <string name="map_affiliation_placeholder">friendly, hostile, neutral, unknown</string>
+    <string name="map_color_label">Màu</string>
+    <string name="map_color_placeholder">#00A8FF</string>
+    <string name="map_icon_label">Biểu tượng</string>
+    <string name="map_icon_select_hint">Nhấn để chọn biểu tượng</string>
+    <string name="map_static_marker_checkbox">Điểm đánh dấu tĩnh (sân bay, công trình, v.v.)</string>
+    <string name="map_airport_fields_title">Thông tin sân bay</string>
+    <string name="map_collapse_airport_fields_cd">Thu gọn thông tin sân bay</string>
+    <string name="map_expand_airport_fields_cd">Mở rộng thông tin sân bay</string>
+    <string name="map_icao_label">ICAO</string>
+    <string name="map_icao_placeholder">EDDF</string>
+    <string name="map_iata_label">IATA</string>
+    <string name="map_iata_placeholder">FRA</string>
+    <string name="map_elevation_m_label">Độ cao (m)</string>
+    <string name="map_elevation_m_placeholder">100</string>
+    <string name="map_frequencies_json_label">Tần số (JSON)</string>
+    <string name="map_frequencies_json_placeholder">{\"tower\":\"118.5\", \"ground\":\"121.9\"}</string>
+    <string name="map_runways_title">Đường băng</string>
+    <string name="map_remove_runway_cd">Gỡ bỏ đường băng</string>
+    <string name="map_runway_name_label">Tên</string>
+    <string name="map_runway_length_m_label">Chiều dài (m)</string>
+    <string name="map_runway_width_m_label">Chiều rộng (m)</string>
+    <string name="map_runway_surface_label">Bề mặt</string>
+    <string name="map_runway_ils_mhz_label">ILS (MHz)</string>
+    <string name="map_runway_ils_range_hint">Phạm vi: 108.00–137.00 MHz</string>
+    <string name="map_runway_ils_invalid_format">Định dạng không hợp lệ</string>
+    <string name="map_runway_ils_out_of_range">Ngoài phạm vi (108.00–137.00)</string>
+    <string name="map_runway_heading_deg_label">Hướng (°)</string>
+    <string name="map_runway_heading_invalid_range">Hướng phải nằm trong khoảng 0–359.9°</string>
+    <string name="map_runway_heading_range_hint">0–359.9°</string>
+    <string name="map_runway_lighting_checkbox">Đèn chiếu sáng</string>
+    <string name="map_notes_label">Ghi chú</string>
+    <string name="map_add_runway_button">Thêm đường băng</string>
+    <string name="map_tactical_fields_title">Thông tin chiến thuật</string>
+    <string name="map_unit_type_label">Loại đơn vị</string>
+    <string name="map_unit_type_placeholder">Bộ binh, thiết giáp, v.v.</string>
+    <string name="map_threat_level_label">Mức đe dọa</string>
+    <string name="map_threat_level_placeholder">0-10</string>
+    <string name="map_threat_level_range_hint">Phạm vi: 0–10</string>
+    <string name="map_threat_level_invalid_error">Phải là số nguyên từ 0 đến 10</string>
+    <string name="map_strength_label">Số lượng đơn vị</string>
+    <string name="map_strength_placeholder">Số lượng đơn vị</string>
+    <string name="map_strength_invalid_error">Phải là số nguyên không âm</string>
+    <string name="map_geography_admin_title">Địa lý &amp; hành chính</string>
+    <string name="map_country_label">Quốc gia</string>
+    <string name="map_country_placeholder">Đức</string>
+    <string name="map_region_label">Khu vực</string>
+    <string name="map_region_placeholder">Hesse</string>
+    <string name="map_timezone_label">Múi giờ</string>
+    <string name="map_timezone_placeholder">Europe/Berlin</string>
+    <string name="map_metadata_title">Siêu dữ liệu</string>
+    <string name="map_source_label">Nguồn</string>
+    <string name="map_source_placeholder">OpenFlightMaps, user_created, v.v.</string>
+    <string name="map_tags_placeholder">civil,military,public (phân cách bằng dấu phẩy)</string>
+    <string name="map_edit_route_title">Chỉnh sửa lộ trình</string>
+    <string name="map_route_name_label">Tên lộ trình</string>
+    <string name="map_route_auto_generated_description">Tự động tạo từ nhóm điểm đánh dấu</string>
+    <string name="map_color_custom">Tùy chỉnh</string>
+    <string name="map_color_blue">Xanh dương</string>
+    <string name="map_color_red">Đỏ</string>
+    <string name="map_color_green">Xanh lá</string>
+    <string name="map_color_yellow">Vàng</string>
+    <string name="map_color_orange">Cam</string>
+    <string name="map_color_purple">Tím</string>
+    <string name="map_color_pink">Hồng</string>
+    <string name="map_color_cyan">Xanh lơ</string>
+    <string name="map_color_teal">Xanh cổ vịt</string>
+    <string name="map_color_indigo">Chàm</string>
+    <string name="map_color_mint">Xanh bạc hà</string>
+    <string name="map_color_brown">Nâu</string>
+    <string name="map_color_gray">Xám</string>
+    <string name="map_color_white">Trắng</string>
+    <string name="map_color_black">Đen</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- DATAPAD -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="datapad_title">DataPad</string>
+    <string name="datapad_encrypted_connection">🔒 Mã hóa AES-GCM • %1$s:%2$d</string>
+    <string name="datapad_setup_instructions">Đảm bảo forward_parsed_udp.py đang chạy</string>
+    <string name="datapad_command_example">python forward_parsed_udp.py --host %1$s --port %2$d</string>
+    <string name="datapad_encryption_info">🔒 Dữ liệu được mã hóa bằng AES-GCM</string>
+    <string name="datapad_configuration_tips_label">Mẹo cấu hình</string>
+    <string name="datapad_configuration_tips_text">• Thay đổi cài đặt sẽ khởi động lại socket UDP
+• Để trống IP liên kết để lắng nghe trên mọi giao diện mạng
+• Cổng mặc định: 5010</string>
+
+    <string name="datapad_settings_description">Bật hoặc tắt DataPad. Khi tắt, ứng dụng sẽ không lắng nghe dữ liệu đo từ xa qua UDP và các nút điều khiển DataPad sẽ bị ẩn.</string>
+
+    <!-- ECDH / Device settings -->
+    <string name="datapad_ecdh_title">Chế độ bắt tay ECDH</string>
+    <string name="datapad_ecdh_description_secure">Từ nay, mã hóa an toàn theo phiên luôn được bật.</string>
+    <string name="datapad_device_name_label">Tên thiết bị</string>
+    <string name="datapad_device_name_placeholder">Máy tính bảng Android</string>
+    <string name="datapad_device_name_support">Dùng để nhận dạng thiết bị này trong quá trình bắt tay. Khi bạn quét mã QR, tên này sẽ được ghi lại trên máy chủ và hiển thị trong danh sách thiết bị đã xác thực.</string>
+    <string name="datapad_device_id_label">ID thiết bị (suy ra từ khóa)</string>
+    <string name="datapad_server_ip_label">IP máy chủ (Unicast)</string>
+    <string name="datapad_server_ip_placeholder">192.168.178.100</string>
+    <string name="datapad_server_ip_hint">Để trống để dò tìm qua quảng bá (kém an toàn hơn)</string>
+    <string name="datapad_ecdh_info_title">Thông tin chế độ ECDH</string>
+    <string name="datapad_settings_generate_key">Tạo khóa</string>
+    <string name="datapad_ecdh_info_text">• Phải thêm thiết bị vào authorized_devices.json trên máy chủ DCS\n• Quá trình bắt tay tự động thiết lập khóa phiên\n• Khóa phiên thay đổi sau mỗi lần kết nối (bảo mật chuyển tiếp)</string>
+    <string name="datapad_ecdh_warning">⚠️ ECDH yêu cầu cập nhật máy chủ Python (xem docs/technical/ECDH_HANDSHAKE_PROPOSAL.md)</string>
+
+    <string name="datapad_section_aircraft_pilot">Máy bay &amp; phi công</string>
+    <string name="datapad_section_flight_performance">Tính năng bay</string>
+    <string name="datapad_field_angle_of_attack">Góc tấn</string>
+    <string name="datapad_field_g_load_x">Quá tải trục X (G)</string>
+    <string name="datapad_field_g_load_y">Quá tải trục Y (G)</string>
+    <string name="datapad_field_g_load_z">Quá tải trục Z (G)</string>
+    <string name="datapad_section_engine">Động cơ</string>
+    <string name="datapad_field_rpm_left">RPM trái</string>
+    <string name="datapad_field_rpm_right">RPM phải</string>
+    <string name="datapad_field_egt_left">EGT trái</string>
+    <string name="datapad_field_egt_right">EGT phải</string>
+    <string name="datapad_field_throttle">Tay ga</string>
+    <string name="datapad_field_afterburner">Đốt tăng lực</string>
+    <string name="datapad_section_aircraft_mass">Khối lượng máy bay</string>
+    <string name="datapad_field_total_mass">Tổng khối lượng</string>
+    <string name="datapad_field_empty_mass">Khối lượng không tải</string>
+    <string name="datapad_field_payload">Tải trọng hữu ích</string>
+    <string name="datapad_section_flight_controls">Điều khiển bay &amp; cân bằng</string>
+    <string name="datapad_field_pitch">Chúc/ngóc (pitch)</string>
+    <string name="datapad_field_roll">Nghiêng (roll)</string>
+    <string name="datapad_field_yaw">Lệch hướng (yaw)</string>
+    <string name="datapad_field_trim_pitch">Cân bằng dọc</string>
+    <string name="datapad_field_trim_roll">Cân bằng ngang</string>
+    <string name="datapad_field_trim_yaw">Cân bằng hướng</string>
+    <string name="datapad_section_gear_config">Càng đáp &amp; cấu hình</string>
+    <string name="datapad_field_nose_gear">Càng mũi</string>
+    <string name="datapad_field_left_gear">Càng trái</string>
+    <string name="datapad_field_right_gear">Càng phải</string>
+    <string name="datapad_gear_down">Đã hạ</string>
+    <string name="datapad_gear_up">Đã thu</string>
+    <string name="datapad_gear_transit">Đang chuyển động</string>
+    <string name="datapad_field_weight_on_wheels">Trạng thái tiếp đất</string>
+    <string name="datapad_field_flaps">Cánh tà</string>
+    <string name="datapad_field_speedbrake">Phanh khí động</string>
+    <string name="datapad_field_canopy">Nắp buồng lái</string>
+    <string name="datapad_canopy_open">Mở</string>
+    <string name="datapad_canopy_closed">Đóng</string>
+    <string name="datapad_canopy_moving">Đang chuyển động</string>
+    <string name="datapad_field_hook">Móc hãm</string>
+    <string name="datapad_hook_down">Đã hạ</string>
+    <string name="datapad_hook_up">Đã thu</string>
+    <string name="datapad_section_lights">Đèn</string>
+    <string name="datapad_field_landing_light">Đèn hạ cánh</string>
+    <string name="datapad_field_taxi_light">Đèn lăn</string>
+    <string name="datapad_field_nav_light">Đèn định vị</string>
+    <string name="datapad_field_strobe_light">Đèn chớp</string>
+    <string name="datapad_field_formation_light">Đèn đội hình</string>
+    <string name="datapad_section_systems_status">Trạng thái hệ thống</string>
+    <string name="datapad_field_electrical">Điện</string>
+    <string name="datapad_field_hydraulic">Thủy lực</string>
+    <string name="datapad_field_apu">APU</string>
+    <string name="datapad_field_generator">Máy phát điện</string>
+    <string name="datapad_section_mission_time">Thời gian nhiệm vụ</string>
+    <string name="datapad_field_time">Thời gian</string>
+    <string name="datapad_section_nearby_units">Đơn vị lân cận (%1$d)</string>
+    <string name="datapad_section_flight_params">Thông số bay</string>
+    <string name="datapad_field_altitude">Độ cao</string>
+    <string name="datapad_field_heading">Hướng bay</string>
+    <string name="datapad_field_bank">Góc nghiêng</string>
+    <string name="datapad_section_performance">Tính năng bay</string>
+    <string name="datapad_field_indicated_airspeed">Tốc độ chỉ thị</string>
+    <string name="datapad_field_true_airspeed">Tốc độ thực</string>
+    <string name="datapad_field_vertical_speed">Tốc độ thẳng đứng</string>
+    <string name="datapad_field_mach">Mach</string>
+    <string name="datapad_section_weapons">Vũ khí &amp; biện pháp đối phó</string>
+    <string name="datapad_field_master_arm">Trạng thái vũ khí (MASTER ARM)</string>
+    <string name="datapad_master_arm_armed">Sẵn sàng khai hỏa</string>
+    <string name="datapad_master_arm_safe">An toàn</string>
+    <string name="datapad_field_stations">Giá treo</string>
+    <string name="datapad_field_total_count">Tổng số lượng</string>
+    <string name="datapad_field_flares">Mồi bẫy nhiệt</string>
+    <string name="datapad_field_chaff">Mồi bẫy radar</string>
+    <string name="datapad_field_radar_active">Radar hoạt động</string>
+    <string name="datapad_field_jamming">Gây nhiễu</string>
+    <string name="datapad_field_ir_jamming">Gây nhiễu hồng ngoại</string>
+    <string name="datapad_field_ai_on">AI hoạt động</string>
+    <string name="datapad_field_human">Người chơi</string>
+    <string name="datapad_section_radar">Radar</string>
+    <string name="datapad_field_mode">Chế độ</string>
+    <string name="datapad_field_range">Tầm hoạt động</string>
+    <string name="datapad_field_locked">Đã khóa</string>
+    <string name="datapad_field_track_count">Số mục tiêu theo dõi</string>
+    <string name="datapad_field_azimuth">Góc phương vị</string>
+    <string name="datapad_field_elevation">Góc tà</string>
+    <string name="datapad_field_scan">Quét</string>
+    <string name="datapad_radar_tracks">Mục tiêu theo dõi:</string>
+    <string name="datapad_station_label">Giá treo %1$s</string>
+    <string name="datapad_type_count">Loại %1$s • Số lượng %2$d</string>
+    <string name="datapad_track_label">Mục tiêu theo dõi %1$d</string>
+    <string name="datapad_track_detail">%1$s • %2$s</string>
+    <string name="datapad_section_rwr_threats">Mối đe dọa RWR (%1$d)</string>
+    <string name="datapad_rwr_azimuth_prefix">Góc phương vị:</string>
+    <string name="datapad_rwr_priority_prefix">Độ ưu tiên:</string>
+    <string name="datapad_section_position">Vị trí</string>
+    <string name="datapad_time_seconds_ago">%1$d giây trước</string>
+    <string name="datapad_time_minutes_ago">%1$d phút trước</string>
+    <string name="datapad_time_hours_ago">%1$d giờ trước</string>
+    <string name="datapad_field_latitude">Vĩ độ</string>
+    <string name="datapad_field_longitude">Kinh độ</string>
+    <string name="datapad_field_x">X</string>
+    <string name="datapad_field_y">Y</string>
+    <string name="datapad_field_z">Z</string>
+    <string name="datapad_section_additional_info">Thông tin bổ sung</string>
+    <string name="datapad_field_timestamp">Dấu thời gian</string>
+    <string name="datapad_field_unit_id">ID đơn vị</string>
+    <string name="datapad_field_streamer_version">Phiên bản bộ truyền dữ liệu</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- SETTINGS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_dark_mode">Chế độ tối</string>
+    <string name="settings_toggle_dark_mode">Bật/tắt chế độ tối</string>
+    <string name="settings_reset_fab_positions">Đặt lại vị trí nút nổi</string>
+    <string name="settings_view_contributors_json">Xem JSON người đóng góp</string>
+    <string name="settings_select_visible_aircraft">Chọn máy bay hiển thị</string>
+    <string name="settings_select_visible_maps">Chọn bản đồ hiển thị</string>
+    <string name="settings_map_visibility_explain">Chọn bản đồ DCS để hiển thị điểm đánh dấu trong trình xem bản đồ. Mặc định: Caucasus và Marianas.</string>
+    <string name="settings_map_dialog_title">Chọn bản đồ hiển thị</string>
+    <string name="settings_map_dialog_explain">Chọn bản đồ mà bạn muốn xem điểm đánh dấu:</string>
+    <string name="settings_map_no_maps_found">Không tìm thấy bản đồ nào có điểm đánh dấu trong cơ sở dữ liệu</string>
+    <string name="settings_reset_map_visibility_title">Đặt lại bản đồ hiển thị về mặc định</string>
+    <string name="settings_reset_map_visibility_message">Thao tác này sẽ đặt lại để chỉ hiển thị điểm đánh dấu từ bản đồ Caucasus và Marianas. Tiếp tục?</string>
+    <string name="settings_reset_to_defaults">Đặt lại về mặc định</string>
+    <string name="settings_view_internal_tag_json">Xem JSON nhãn nội bộ</string>
+    <string name="settings_view_default_asset_json">Xem JSON tài nguyên mặc định</string>
+    <string name="clipboard_tags_json_label">JSON nhãn</string>
+    <string name="clipboard_sources_json_label">JSON nguồn</string>
+    <string name="clipboard_contributors_json_label">JSON người đóng góp</string>
+    <string name="settings_import_reload_tags">Nhập &amp; tải lại nhãn</string>
+    <string name="settings_font_size">%1$d sp</string>
+    <string name="settings_aircraft_dialog_title">Chọn máy bay hiển thị</string>
+    <string name="settings_aircraft_select_all">Chọn tất cả</string>
+    <string name="settings_aircraft_select_none">Bỏ chọn tất cả</string>
+    <string name="settings_tag_json_title">JSON nhãn</string>
+    <string name="settings_sources_json_title">JSON nguồn</string>
+    <string name="settings_contributors_json_title">JSON người đóng góp</string>
+    <string name="settings_reset_visibility_title">Đặt lại chế độ hiển thị về mặc định</string>
+    <string name="settings_reset_visibility_message">Thao tác này sẽ hiển thị tất cả danh mục máy bay đi kèm. Tiếp tục?</string>
+    <string name="settings_external_import_folder">Thư mục nhập bên ngoài</string>
+    <string name="settings_remove_import_folder">Gỡ bỏ thư mục nhập</string>
+    <string name="settings_reimport_bundled_assets">Nhập lại tài nguyên đi kèm</string>
+    <string name="settings_reset_bundled_imports">Đặt lại tài nguyên đi kèm (xóa + nhập lại)</string>
+    <string name="settings_reset_bundled_imports_title">Đặt lại tài nguyên đi kèm</string>
+    <string name="settings_reset_bundled_imports_message">Thao tác này sẽ xóa tất cả tệp trong bộ nhớ nội bộ và nhập lại tài nguyên đi kèm. Tiếp tục?</string>
+    <string name="settings_importing">Đang nhập…</string>
+    <string name="settings_processing">Đang xử lý…</string>
+    <string name="settings_version">Phiên bản: %1$s</string>
+    <string name="settings_viewer_layout">Bố cục trình xem</string>
+    <string name="settings_fab_positions_explain">Đặt lại vị trí các nút thao tác nổi về mặc định</string>
+    <string name="settings_fab_size">Kích thước nút nổi</string>
+    <string name="settings_fab_size_explain">Thay đổi kích thước tất cả nút thao tác nổi</string>
+    <string name="settings_fab_size_tiny">Rất nhỏ</string>
+    <string name="settings_fab_size_small">Nhỏ</string>
+    <string name="settings_fab_size_medium">Vừa</string>
+    <string name="settings_fab_size_large">Lớn</string>
+    <string name="setup_fab_size_recommendation">Đề xuất: %1$s</string>
+    <string name="contributors_title">Người đóng góp</string>
+    <string name="contributors_explain">Xem và quản lý người đóng góp cho dự án</string>
+    <string name="error_encoding_contributors">Lỗi khi mã hóa dữ liệu người đóng góp</string>
+    <string name="role_label">Vai trò: %1$s</string>
+    <string name="contributor_date">Đã thêm vào %1$s</string>
+    <string name="document_sources_title">Nguồn tài liệu</string>
+    <string name="document_sources_explain">Quản lý tham chiếu nguồn tài liệu</string>
+    <string name="license_label">Giấy phép: %1$s</string>
+    <string name="settings_visibility">Máy bay hiển thị</string>
+    <string name="settings_aircraft_visibility_explain">Thiết lập máy bay xuất hiện trong trình duyệt</string>
+    <string name="tags_title">Nhãn</string>
+    <string name="settings_view_internal_tag_json_explain">Xem cấu hình nhãn nội bộ dạng JSON</string>
+    <string name="error_loading_tags">Lỗi khi tải nhãn</string>
+    <string name="no_default_tags_asset">Không tìm thấy tài nguyên nhãn mặc định</string>
+    <string name="msg_tags_imported">Đã nhập nhãn thành công</string>
+    <string name="total_unique_tags">Tổng số nhãn khác nhau: %1$d</string>
+    <string name="files_with_tags">Tệp có nhãn: %1$d</string>
+    <string name="markdown_title">Cài đặt Markdown</string>
+    <string name="settings_markdown_font_size">Cỡ chữ Markdown</string>
+    <string name="msg_copied_to_clipboard">Đã sao chép vào bộ nhớ tạm</string>
+    <string name="settings_import_title">Cài đặt nhập</string>
+    <string name="folder_selected">Thư mục: %1$s</string>
+    <string name="no_folder_selected_tap">Chưa chọn thư mục. Chạm để chọn.</string>
+    <string name="settings_import_help">Chọn thư mục bên ngoài để nhập tệp PDF và Markdown</string>
+    <string name="import_failed">Nhập thất bại</string>
+    <string name="wipe_import_failed">Xóa và nhập thất bại: %1$s</string>
+    
+    <plurals name="files_imported">
+        <item quantity="one">Đã nhập %d tệp</item>
+        <item quantity="other">Đã nhập %d tệp</item>
+    </plurals>
+
+    <plurals name="imported_files">
+        <item quantity="one">Đã nhập %1$d tệp</item>
+        <item quantity="other">Đã nhập %1$d tệp</item>
+    </plurals>
+
+    <plurals name="wiped_imported_files">
+        <item quantity="one">Đã xóa và nhập %1$d tệp</item>
+        <item quantity="other">Đã xóa và nhập %1$d tệp</item>
+    </plurals>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- STATES & STATUS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="status_loading">Đang tải…</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- LANGUAGE -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="settings_language_label">Ngôn ngữ</string>
+    <string name="language_english">Tiếng Anh</string>
+    <string name="language_german">Tiếng Đức</string>
+    <string name="language_spanish">Tiếng Tây Ban Nha</string>
+    <string name="language_simplified_chinese">Tiếng Trung giản thể</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="settings_language_restart_message">Đã lưu ngôn ngữ. Vui lòng khởi động lại ứng dụng để áp dụng thay đổi.</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- CONTENT DESCRIPTIONS (Accessibility) -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="cd_marked">Đã đánh dấu</string>
+    <string name="cd_shortcut">Lối tắt</string>
+    <string name="cd_note">Ghi chú</string>
+    <string name="cd_flight">Chuyến bay</string>
+    <string name="cd_reset_checklist">Đặt lại danh sách kiểm tra</string>
+    <string name="cd_collapse_all">Thu gọn tất cả</string>
+    <string name="cd_expand_all">Mở rộng tất cả</string>
+    <string name="cd_quick_access">Truy cập nhanh</string>
+    <string name="cd_filter_by_tags">Lọc theo nhãn</string>
+    <string name="cd_search_files">Tìm kiếm tệp</string>
+    <string name="cd_open_aviation_map">Mở bản đồ hàng không</string>
+    <string name="cd_edit_tags">Chỉnh sửa nhãn</string>
+    <string name="cd_rename">Đổi tên</string>
+    <string name="cd_settings">Cài đặt</string>
+    <string name="cd_lock_screen">Khóa màn hình</string>
+    <string name="cd_unlock_screen">Mở khóa màn hình</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- UI DIALOGS & MESSAGES -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="dialog_import">Nhập</string>
+    <string name="dialog_file">Tệp</string>
+    <string name="dialog_folder">Thư mục</string>
+    <string name="dialog_rename_shortcut">Đổi tên lối tắt</string>
+    <string name="dialog_name">Tên</string>
+    <string name="dialog_search_files">Tìm kiếm tệp</string>
+    <string name="dialog_select_category">Chọn danh mục</string>
+    <string name="dialog_import_files">Nhập tệp từ thiết bị</string>
+    <string name="dialog_import_files_message">Chưa có tệp nào được nhập tự động. Bạn có muốn chọn tệp hoặc thư mục để nhập không?\n(Khuyên dùng cho tệp PDF và Markdown)</string>
+    <string name="dialog_pick_files">Chọn tệp</string>
+    <string name="dialog_pick_folder">Chọn thư mục</string>
+    <string name="create_new_folder">Tạo thư mục mới</string>
+    <string name="dialog_create_folder">Tạo thư mục</string>
+    <string name="dialog_enter_folder_name">Nhập tên thư mục</string>
+    <string name="folder_name_empty">Tên thư mục không được để trống</string>
+    <string name="folder_already_exists">Đã có thư mục trùng tên</string>
+    <string name="folder_created">Đã tạo thư mục thành công</string>
+    <string name="msg_no_matching_files">Không tìm thấy tệp phù hợp</string>
+    <string name="msg_file_already_in_category">Tệp đã nằm trong danh mục này</string>
+    <string name="msg_fab_positions_restored">Đã khôi phục vị trí nút nổi</string>
+    <string name="shortcuts">Lối tắt</string>
+    <string name="greeting_default_name">Android</string>
+    <string name="state_on">Bật</string>
+    <string name="state_off">Tắt</string>
+    <string name="pdf_page_number">Trang PDF %1$d</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- DATAPAD -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="datapad_reception_on">Nhận dữ liệu: Bật</string>
+    <string name="datapad_reception_off">Nhận dữ liệu: Tắt</string>
+    <string name="datapad_connected">Đã kết nối</string>
+    <string name="datapad_waiting_for_data">Đang chờ dữ liệu</string>
+    <string name="datapad_last_heartbeat">Tín hiệu duy trì kết nối gần nhất: %1$s</string>
+    <string name="datapad_toggle_reception_on">Tắt nhận dữ liệu</string>
+    <string name="datapad_toggle_reception_off">Bật nhận dữ liệu</string>
+    <string name="datapad_no_data">Chưa nhận được dữ liệu bay</string>
+    <string name="datapad_expected_command">Lệnh cần dùng:</string>
+    <string name="datapad_aircraft">Máy bay</string>
+    <string name="datapad_pilot">Phi công</string>
+    <string name="datapad_coalition">Phe</string>
+    <string name="datapad_group">Nhóm</string>
+    <string name="datapad_environment">Môi trường</string>
+    <string name="datapad_temperature">Nhiệt độ</string>
+    <string name="datapad_pressure">Áp suất</string>
+    <string name="datapad_wind_speed">Tốc độ gió</string>
+    <string name="datapad_wind_direction">Hướng gió</string>
+    <string name="datapad_visibility">Tầm nhìn</string>
+    <string name="datapad_clouds">Mây</string>
+    <string name="datapad_not_available">Không có dữ liệu</string>
+
+    <string name="datapad_packet_timing">Khoảng thời gian giữa các gói tin: %1$d ms / %2$d ms / %3$d ms (tối thiểu/trung bình/tối đa)</string>
+    <string name="datapad_temperature_c_f">%.1f°C (%.1f°F)</string>
+    <string name="datapad_pressure_hpa_inhg">%.1f hPa (%.2f inHg)</string>
+    <string name="datapad_wind_speed_ms_kts">%.1f m/s (%.1f kt)</string>
+    <string name="datapad_direction_deg">%.1f°</string>
+    <string name="datapad_visibility_m_nm">%.0f m (%.1f nm)</string>
+    <string name="datapad_aoa_deg">%.2f°</string>
+    <string name="datapad_g_load_unit">%.2f G</string>
+    <string name="datapad_percent_format">%.1f%%</string>
+    <string name="datapad_temp_c_format">%.0f°C</string>
+    <string name="datapad_mass_kg_format">%.0f kg</string>
+    <string name="datapad_percent_format_int">%.0f%%</string>
+    <string name="datapad_altitude_m_format">%.1f m</string>
+    <string name="datapad_heading_deg_format">%.1f°</string>
+    <string name="datapad_angle_deg_format">%.2f°</string>
+    <string name="datapad_vs_ms_fpm">%.2f m/s (%.0f ft/min)</string>
+    <string name="datapad_unit_details_format">%1$s • %2$s</string>
+    <string name="datapad_distance_m_format_int">%.0f m</string>
+    <string name="datapad_na_symbol">?</string>
+    <string name="datapad_rwr_contact_format">%1$s %2$s • %3$s %4$s</string>
+    <string name="datapad_azimuth_deg_format">%.0f°</string>
+    <string name="datapad_speed_ms_kts">%.1f m/s (%.1f kt)</string>
+    <string name="datapad_range_m_format">%.0f m</string>
+    <string name="datapad_na_value">--</string>
+    <string name="datapad_time_format_hms">%02d:%02d:%02d</string>
+    <string name="datapad_last_heartbeat_with_bullet">• Tín hiệu duy trì kết nối gần nhất: %1$s</string>
+
+    <!--═══════════════════════════════════════════════════════════════════════ -->
+    <!-- DATAPAD SETTINGS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="datapad_settings_title">Cài đặt DataPad</string>
+    <string name="datapad_settings_udp_port">Cổng UDP</string>
+    <string name="datapad_settings_udp_port_placeholder">5010</string>
+    <string name="datapad_settings_port_range">Phạm vi cổng: 1024-65535</string>
+    <string name="datapad_settings_bind_ip">Địa chỉ IP liên kết</string>
+    <string name="datapad_settings_bind_ip_placeholder">0.0.0.0 (mọi giao diện mạng)</string>
+    <string name="datapad_settings_bind_ip_hint">Để trống = lắng nghe trên mọi giao diện mạng</string>
+    <string name="datapad_settings_save_restart">Lưu &amp; khởi động lại</string>
+
+    <string name="datapad_public_key_label">Khóa công khai (Base64)</string>
+    <string name="datapad_cd_copy_public_key">Sao chép khóa công khai</string>
+    <string name="datapad_public_key_copied_feedback">Đã sao chép khóa công khai vào bộ nhớ tạm ✅</string>
+    <string name="datapad_public_key_copy_hint">Sao chép khóa công khai Base64 này vào mục tương ứng trong authorized_devices.json trên máy chủ</string>
+
+    <!-- Copy helpers -->
+    <string name="datapad_cd_copy_device_id">Sao chép ID thiết bị</string>
+    <string name="datapad_device_id_copied_feedback">Đã sao chép ID thiết bị vào bộ nhớ tạm ✅</string>
+    <string name="datapad_copy_both">Sao chép cả hai</string>
+    <string name="datapad_copy_both_copied_feedback">Đã sao chép ID thiết bị + khóa công khai vào bộ nhớ tạm ✅</string>
+    <string name="datapad_combined_device_id_label">ID thiết bị: </string>
+    <string name="datapad_combined_public_key_label">Khóa công khai:\n</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- FILES & FOLDERS -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="files_in_folder">Tệp trong: %1$s</string>
+    <string name="select_another_folder">Chọn thư mục khác</string>
+    <string name="select_folder">Chọn thư mục</string>
+    <string name="select_this_folder">Chọn thư mục này</string>
+    <string name="import_file_or_folder">Nhập một tệp hay toàn bộ thư mục (tất cả tệp .pdf/.md)?</string>
+    <string name="moved_to_category">Đã chuyển đến %1$s</string>
+    <string name="msg_could_not_move">Không thể di chuyển: %1$s</string>
+    <string name="could_not_move">Không thể di chuyển: %1$s</string>
+    <string name="page_text_title">Văn bản trang (trang %1$d)</string>
+    <string name="pdf_text_clip_label">Văn bản PDF</string>
+    <string name="pdf_error_unsupported_pixel_format">Định dạng điểm ảnh không được hỗ trợ cho trang %1$d</string>
+    <string name="viewer_unsupported_format_md_pdf">Định dạng tệp không được hỗ trợ: .%1$s\nHỗ trợ: .md, .markdown, .pdf</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- MARKDOWN VIEWER -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="markdown_label_h1">Tiêu đề 1</string>
+    <string name="markdown_label_custom_block">Khối tùy chỉnh</string>
+    <string name="markdown_label_blockquote">Khối trích dẫn</string>
+    <string name="markdown_label_code_block">Khối mã</string>
+    <string name="markdown_label_ordered_list">Danh sách đánh số</string>
+    <string name="markdown_label_unordered_list">Danh sách không đánh số</string>
+    <string name="markdown_label_table">Bảng</string>
+    <string name="markdown_label_horizontal_rule">Đường kẻ ngang</string>
+    <string name="markdown_label_image">Hình ảnh</string>
+    <string name="markdown_label_link">Liên kết</string>
+    <string name="markdown_label_task_list">Danh sách công việc</string>
+    <string name="markdown_label_bullet_point_text">Dấu đầu dòng</string>
+    <string name="markdown_label_strikethrough">Gạch ngang chữ</string>
+    <string name="markdown_label_superscript">Chỉ số trên</string>
+    <string name="markdown_label_subscript">Chỉ số dưới</string>
+    <string name="markdown_label_highlight">Tô sáng</string>
+    <string name="markdown_label_inline_code">Mã trong dòng</string>
+    <string name="markdown_label_emoji">Biểu tượng cảm xúc</string>
+    <string name="markdown_bullet_point">• </string>
+    <string name="markdown_checkbox_count_format"> | %1$d/%2$d</string>
+    <string name="markdown_collapse">Thu gọn</string>
+    <string name="markdown_expand">Mở rộng</string>
+    <string name="cd_menu">Trình đơn</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- INTERNAL FILES -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="no_files_found">Không tìm thấy tệp nào</string>
+    <string name="no_subfolders_found">Không tìm thấy thư mục con nào</string>
+    <string name="root">Thư mục gốc</string>
+    <string name="file_or_files">tệp</string>
+    <string name="files_multiple">tệp</string>
+    <string name="shortcuts_label">Lối tắt</string>
+    <string name="rename_label">Đổi tên</string>
+    <string name="page_number_format">Trang %1$d</string>
+    <string name="edit_tags_label">Chỉnh sửa nhãn</string>
+    <string name="cd_list_view_label">Dạng danh sách</string>
+    <string name="cd_grid_view_label">Dạng lưới</string>
+    <string name="cd_search_files_label">Tìm kiếm tệp</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- LEGACY COMPATIBILITY (deprecated - use semantic names above) -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="title_my_files">@string/nav_my_files</string>
+    <string name="import_file">@string/file_import</string>
+    <string name="refresh">@string/action_refresh</string>
+    <string name="toggle_dark_mode">@string/settings_toggle_dark_mode</string>
+    <string name="no_files">@string/file_no_files</string>
+    <string name="add_file">@string/file_add</string>
+    <string name="delete_file">@string/file_delete</string>
+    <string name="delete_confirm">@string/file_delete_confirm</string>
+    <string name="delete">@string/action_delete</string>
+    <string name="cancel">@string/action_cancel</string>
+    <string name="category">@string/file_category</string>
+    <string name="file">@string/file_single</string>
+    <string name="files">@string/file_plural</string>
+    <string name="expand">@string/nav_expand</string>
+    <string name="collapse">@string/nav_collapse</string>
+    <string name="unsupported_file_format">@string/file_unsupported_format</string>
+    <string name="back">@string/action_back</string>
+    <string name="file_list">@string/nav_file_list</string>
+    <string name="settings">@string/nav_settings</string>
+    <string name="dark_mode">@string/settings_dark_mode</string>
+    <string name="ok">@string/action_ok</string>
+    <string name="error_loading_pdf">@string/pdf_error_loading</string>
+    <string name="drawing">@string/pdf_drawing</string>
+    <string name="eraser">@string/pdf_eraser</string>
+    <string name="view">@string/pdf_view</string>
+    <string name="width">@string/pdf_width</string>
+    <string name="save">@string/action_save</string>
+    <string name="undo">@string/action_undo</string>
+    <string name="highlight">@string/pdf_highlight</string>
+    <string name="checklist">@string/checklist_title</string>
+    <string name="open_folders">@string/file_open_folders</string>
+    <string name="up">@string/nav_up</string>
+    <string name="open">@string/action_open</string>
+    <string name="reset">@string/action_reset</string>
+    <string name="export">@string/action_export</string>
+    <string name="loading">@string/status_loading</string>
+    <string name="use_unified_viewer_for_pdf">@string/pdf_use_unified_viewer</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- DATABASE UPDATE -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="db_update_title">Có bản cập nhật cơ sở dữ liệu</string>
+    <string name="db_update_message">Đã có phiên bản mới của cơ sở dữ liệu sân bay/địa điểm.\n\nPhiên bản hiện tại: %1$d\nPhiên bản mới: %2$d</string>
+    <string name="db_update_options">Chọn cách cập nhật:</string>
+    <string name="db_update_option_merge">Hợp nhất: Nhập địa điểm mới và giữ lại dữ liệu hiện có của bạn</string>
+    <string name="db_update_option_clean">Nhập mới hoàn toàn: Xóa cơ sở dữ liệu nội bộ và nhập toàn bộ dữ liệu từ phiên bản mới (khuyên dùng cho bản cập nhật lớn)</string>
+    <string name="db_update_option_skip">Bỏ qua: Chưa nhập ngay (có thể thực hiện thủ công sau)</string>
+    <string name="db_update_btn_merge">Hợp nhất</string>
+    <string name="db_update_btn_clean">Nhập mới hoàn toàn</string>
+    <string name="db_update_btn_skip">Bỏ qua</string>
+
+    <!-- MILITARY SYMBOL PICKER -->
+    <string name="military_symbols_title">Ký hiệu quân sự</string>
+    <string name="military_symbols_close">Đóng</string>
+    <string name="military_symbols_affiliation_label">Quan hệ địch–ta</string>
+    <string name="military_symbols_category_label">Danh mục</string>
+
+    <!-- Symbol Categories -->
+    <string name="military_symbols_category_ground_units">Đơn vị mặt đất</string>
+    <string name="military_symbols_category_equipment">Trang bị</string>
+    <string name="military_symbols_category_installations">Công trình</string>
+    <string name="military_symbols_category_activities">Hoạt động</string>
+    <string name="military_symbols_category_unit_size">Quy mô đơn vị</string>
+    <string name="military_symbols_category_aircraft">Máy bay</string>
+    <string name="military_symbols_category_helicopter">Trực thăng</string>
+    <string name="military_symbols_category_ship">Tàu</string>
+    <string name="military_symbols_category_vehicle">Phương tiện</string>
+
+    <!-- Symbol Affiliations -->
+    <string name="military_symbols_affiliation_friendly">Quân ta</string>
+    <string name="military_symbols_affiliation_hostile">Quân địch</string>
+    <string name="military_symbols_affiliation_neutral">Trung lập</string>
+    <string name="military_symbols_affiliation_unknown">Không xác định</string>
+
+    <!-- ROUTE CREATION -->
+    <string name="route_new_name_template">Lộ trình mới %d</string>
+    <string name="route_autosaved_player_position_description">Vị trí người chơi được lưu tự động</string>
+    <string name="route_description_waypoints">Lộ trình có %d điểm dẫn đường</string>
+
+    <string name="route_edit_title">Chỉnh sửa lộ trình</string>
+    <string name="route_create_title">Tạo lộ trình</string>
+    <string name="route_edit_name_content_description">Chỉnh sửa tên lộ trình</string>
+    <string name="route_toggle_opacity_content_description">Thay đổi độ mờ</string>
+    <string name="route_opacity_label">Độ mờ: %d%%</string>
+    <string name="route_instructions_add_waypoints">Thêm điểm dẫn đường thủ công hoặc chạm vào vị trí trên bản đồ</string>
+    <string name="route_instructions_lock_waypoints_title">Khóa điểm dẫn đường để cố định vị trí</string>
+    <string name="route_instructions_lock_waypoints_message">Điểm dẫn đường đã khóa sẽ giữ nguyên vị trí khi tối ưu hóa lộ trình</string>
+    <string name="route_plan_fastest_button">Lập lộ trình nhanh nhất</string>
+    <string name="route_no_candidates_message">Không tạo được lộ trình đề xuất nào.</string>
+    <string name="route_candidate_format">%d) %.1f NM</string>
+    <string name="route_waypoints_label">Điểm dẫn đường (%d)</string>
+    <string name="route_total_distance_format">%.1f NM</string>
+    <string name="route_locked_waypoints_count">%d điểm đã khóa</string>
+    <string name="route_finish_button">Hoàn tất lộ trình</string>
+    <string name="route_dialog_name_title">Tên lộ trình</string>
+    <string name="route_dialog_name_label">Tên</string>
+    <string name="route_dialog_add_waypoint_title">Thêm điểm dẫn đường</string>
+    <string name="route_add_current_player_position">Thêm vị trí hiện tại của người chơi</string>
+    <string name="route_player_position_coordinates_format">%.4f, %.4f</string>
+    <string name="route_search_locations_label">Tìm kiếm địa điểm</string>
+    <string name="route_search_refine_message">... và %d địa điểm khác. Hãy thu hẹp tìm kiếm.</string>
+
+    <string name="route_segment_hdg_distance_format">HDG %03.0f° • %.1f NM</string>
+
+    <string name="route_waypoint_locked_content_description">Đã khóa - vị trí cố định</string>
+    <string name="route_waypoint_unlocked_content_description">Đã mở khóa - có thể tối ưu hóa</string>
+    <string name="route_waypoint_runways_content_description">Có %d đường băng</string>
+    <string name="route_waypoint_ils_content_description">Có ILS</string>
+    <string name="route_waypoint_airport_content_description">Sân bay</string>
+    <string name="route_waypoint_waypoint_content_description">Điểm dẫn đường</string>
+    <string name="route_waypoint_tactical_unit_content_description">Đơn vị chiến thuật</string>
+    <string name="route_waypoint_target_content_description">Mục tiêu</string>
+    <string name="route_waypoint_static_content_description">Tĩnh</string>
+    <string name="action_move_up">Di chuyển lên</string>
+    <string name="action_move_down">Di chuyển xuống</string>
+
+    <!-- MapFlightInstruments -->
+    <string name="map_flight_instrument_no_data">Không có dữ liệu</string>
+    <string name="map_flight_instrument_attitude">Tư thế bay</string>
+    <string name="map_flight_instrument_mach_format">M%.2f</string>
+    <string name="map_flight_instrument_airspeed">Tốc độ bay</string>
+    <string name="map_flight_instrument_vert_speed">Tốc độ thẳng đứng</string>
+    <string name="map_flight_instrument_alt">Độ cao</string>
+    <string name="map_flight_instrument_agl">AGL</string>
+    <string name="map_flight_instrument_hdg">HDG</string>
+    <string name="map_flight_instrument_aoa">AoA</string>
+    <string name="map_flight_instrument_g_load_label">G</string>
+    <string name="map_flight_instrument_g_load">Quá tải (G)</string>
+    <string name="map_flight_instrument_fuel_placeholder">--</string>
+    <string name="map_flight_instrument_fuel_of_kg">trên %1$dkg</string>
+    <string name="map_flight_instrument_fuel">Nhiên liệu</string>
+    <string name="map_flight_instrument_rpm">RPM</string>
+    <string name="map_flight_instrument_wind_unit_kts">kt</string>
+    <string name="map_flight_instrument_wind">Gió</string>
+    <string name="map_flight_instrument_cmds">CMDS</string>
+    <string name="map_flight_instrument_cardinal_n">N</string>
+    <string name="map_flight_instrument_cardinal_e">E</string>
+    <string name="map_flight_instrument_cardinal_s">S</string>
+    <string name="map_flight_instrument_cardinal_w">W</string>
+    <string name="map_flight_instrument_altitude_settings_title">Cài đặt cảnh báo độ cao</string>
+    <string name="map_flight_instrument_ground_height_label">Độ cao địa hình (ft)</string>
+    <string name="map_flight_instrument_warning_height_label">Độ cao cảnh báo AGL (ft)</string>
+    <string name="map_flight_instrument_warning_info">• Cảnh báo vàng khi thấp hơn độ cao cảnh báo\n• Cảnh báo đỏ khi thấp hơn 50% độ cao cảnh báo</string>
+
+    <!-- MapNavigationDisplay -->
+    <string name="map_nav_route_to">Lộ trình đến: %1$s</string>
+    <string name="map_nav_dist_nm">%1$.1f NM</string>
+    <string name="map_nav_hdg">HDG %1$03.0f°</string>
+    <string name="map_nav_final">Chặng cuối:</string>
+    <string name="map_nav_rwy">RWY %1$03.0f°</string>
+    <string name="map_nav_pattern_alt">P:%1$d</string>
+    <string name="map_nav_alt_climb">Cần tăng độ cao</string>
+    <string name="map_nav_alt_descend">Cần giảm độ cao</string>
+    <string name="map_nav_current_alt">C:%1$s</string>
+    <string name="map_nav_current_alt_unavailable">Không khả dụng</string>
+    <string name="map_nav_current_alt_ft">%1$d ft</string>
+    <string name="map_nav_approach_button">Tiếp cận hạ cánh</string>
+    <string name="map_nav_cancel_button">Hủy dẫn đường</string>
+    <string name="map_nav_select_runway">Chọn đường băng</string>
+    <string name="map_nav_pattern_button">Vòng lượn</string>
+    <string name="map_nav_final_dist_nm">Chặng cuối %1$s NM</string>
+    <string name="map_nav_rwy_chip">RWY %1$s (%2$d°)</string>
+    <string name="map_nav_pattern_config">Cấu hình vòng lượn</string>
+    <string name="map_nav_pattern_size">Kích thước:</string>
+    <string name="map_nav_pattern_size_desc">%1$s NM • %2$d ft AGL</string>
+    <string name="map_nav_pattern_direction">Hướng:</string>
+    <string name="map_nav_pattern_dir_left">Trái</string>
+    <string name="map_nav_pattern_dir_right">Phải</string>
+    <string name="map_nav_final_length">Chiều dài chặng cuối:</string>
+    <string name="map_nav_pattern_final_dist_nm">%1$s NM</string>
+    <string name="map_nav_pattern_final_desc_short">Ngắn - Vòng lượn nhanh</string>
+    <string name="map_nav_pattern_final_desc_medium">Vừa - Tiêu chuẩn</string>
+    <string name="map_nav_pattern_final_desc_long">Dài - Nhiều thời gian hơn</string>
+    <string name="map_nav_pattern_final_desc_very_long">Rất dài - Huấn luyện</string>
+    <string name="map_nav_alt_indicator_settings">Cài đặt chỉ báo độ cao</string>
+    <string name="map_nav_level_tolerance_ft">Dung sai bay bằng (ft)</string>
+    <string name="map_nav_warn_tolerance_ft">Ngưỡng cảnh báo (ft)</string>
+    <string name="map_nav_pattern_details">Chi tiết vòng lượn</string>
+    <string name="map_nav_pattern_leg_departure">• Chặng rời sân: HDG %1$03d° • %2$.1f NM</string>
+    <string name="map_nav_pattern_leg_crosswind">• Chặng gió ngang: HDG %1$03d° • %2$.1f NM</string>
+    <string name="map_nav_pattern_leg_downwind">• Chặng xuôi gió: HDG %1$03d° • %2$.1f NM</string>
+    <string name="map_nav_pattern_leg_base">• Cạnh 4 (base): HDG %1$03d° • %2$.1f NM (rẽ tại %3$.1f NM)</string>
+    <string name="map_nav_pattern_leg_final">• Chặng cuối: HDG %1$03d° • %2$.1f NM</string>
+    <string name="map_nav_pattern_size_label">Kích thước vòng lượn</string>
+    <string name="map_nav_pattern_size_normal">Bình thường</string>
+    <string name="map_nav_pattern_size_medium">Vừa</string>
+    <string name="map_nav_pattern_size_large">Lớn</string>
+    <string name="map_nav_pattern_size_very_large">Rất lớn</string>
+    <string name="map_nav_pattern_size_extra_large">Cực lớn</string>
+    <string name="map_nav_pattern_size_huge">Khổng lồ</string>
+    <string name="map_nav_pattern_size_gigantic">Siêu khổng lồ</string>
+    
+    <!-- Landing Pattern for Tactical Markers -->
+    <string name="map_landing_pattern">Vòng lượn hạ cánh</string>
+    <string name="map_landing_pattern_desc">Bật vòng lượn sân bay khi không có đường băng</string>
+    <string name="map_landing_heading">Hướng hạ cánh (°)</string>
+    <string name="map_landing_heading_hint">Nhập hướng tiếp cận hạ cánh (0-360)</string>
+    <string name="map_landing_heading_error">Hướng không hợp lệ (phải từ 0-360)</string>
+    <string name="map_nav_apply_heading">Áp dụng hướng &amp; hiện vòng lượn</string>
+    <string name="map_nav_show_pattern">Hiện vòng lượn</string>
+    <string name="map_nav_pattern_alt_msl">Độ cao vòng lượn: %1$d ft MSL ✎</string>
+    <string name="map_nav_pattern_alt_agl">(%1$d ft AGL + độ cao sân bay %2$d ft)%3$s</string>
+    <string name="map_nav_pattern_alt_custom_suffix"> [Tùy chỉnh]</string>
+    <string name="map_nav_current_alt_label">Hiện tại: %1$s</string>
+    <string name="map_nav_transparency">Độ trong suốt</string>
+    <string name="map_nav_resize_handle">Kéo để đổi kích thước</string>
+    <string name="map_nav_opacity_percent">%1$d%%</string>
+    <string name="map_nav_edit_pattern_alt_title">Chỉnh sửa độ cao vòng lượn (AGL)</string>
+    <string name="map_nav_edit_pattern_alt_label">Nhập độ cao vòng lượn so với mặt đất (AGL), tính bằng feet:</string>
+    <string name="map_nav_edit_pattern_alt_hint">Độ cao (ft AGL)</string>
+    <string name="map_nav_edit_pattern_alt_error">Nhập giá trị từ 500 đến 5000 ft</string>
+    <string name="map_nav_edit_pattern_alt_info">Độ cao vòng lượn thông thường: 1000-2000 ft AGL</string>
+    <string name="map_nav_reset_to_default">Đặt lại về mặc định</string>
+    <string name="map_nav_approach_target_name">%1$s RWY %2$s</string>
+    <string name="map_nav_use_default">Dùng mặc định</string>
+    <string name="map_nav_customize">Tùy chỉnh</string>
+    <string name="map_nav_pattern_altitude">Độ cao vòng lượn</string>
+    <string name="map_nav_final_distance">Khoảng cách tiếp cận cuối</string>
+    <string name="map_nav_rounded_corners">Bo tròn góc</string>
+    <string name="map_nav_left_pattern">Vòng trái</string>
+    <string name="map_nav_right_pattern">Vòng phải</string>
+    <string name="map_nav_landing_heading">Hướng hạ cánh</string>
+    <string name="map_nav_manual_heading_hint">Nhập hướng (0-360°)</string>
+
+    <!-- FlightMiniStatusBar -->
+    <string name="mini_status_bar_battery_level">Mức pin %1$d phần trăm</string>
+    <string name="mini_status_bar_position_ok">Vị trí hợp lệ</string>
+    <string name="mini_status_bar_interarrival_stats">%1$d/%2$d/%3$dms</string>
+
+    <!-- Map Drawing Tools -->
+    <string name="map_drawing_tools_title">Công cụ vẽ</string>
+    <string name="map_drawing_active">✓ Đang vẽ</string>
+    <string name="map_drawing_close_cd">Đóng</string>
+    <string name="map_drawing_brush_type">Loại bút</string>
+    <string name="map_drawing_brush_pen">Bút</string>
+    <string name="map_drawing_brush_marker">Bút dạ</string>
+    <string name="map_drawing_brush_eraser">Tẩy</string>
+    <string name="map_drawing_color">Màu</string>
+    <string name="map_drawing_eraser_size">Kích thước tẩy</string>
+    <string name="map_drawing_brush_size">Kích thước bút</string>
+    <string name="map_drawing_clear_all_cd">Xóa tất cả</string>
+    <string name="map_drawing_clear">Xóa</string>
+    <string name="map_drawing_confirm_clear_title">Xác nhận xóa</string>
+    <string name="map_drawing_confirm_clear_message">Thao tác này sẽ xóa tất cả bản vẽ khỏi bản đồ. Bạn có chắc không?</string>
+    <string name="map_drawing_confirm_clear_second_title">Xác nhận xóa lần nữa</string>
+    <string name="map_drawing_confirm_clear_second_message">Thao tác này không thể hoàn tác. Chạm \"Xác nhận\" để xóa tất cả bản vẽ.</string>
+    <string name="map_drawing_confirm_clear_positive">Xác nhận</string>
+    <string name="map_drawing_confirm_clear_negative">Hủy</string>
+    <string name="map_drawing_save_cd">Lưu</string>
+    <string name="map_drawing_save">Lưu</string>
+    <string name="map_drawing_color_selected_cd">Đã chọn</string>
+
+    <!-- Map Overlays -->
+    <string name="map_overlay_mgrs_grid">Lưới MGRS</string>
+    <string name="map_overlay_mgrs_grid_desc">Lớp phủ hệ tọa độ lưới quân sự</string>
+    <string name="map_overlay_country_borders">Biên giới quốc gia</string>
+    <string name="map_overlay_country_borders_desc">Làm nổi bật ranh giới chính trị và hành chính</string>
+    <string name="map_overlay_border_epoch_label">Giai đoạn lịch sử</string>
+    <string name="map_overlay_border_epoch_desc">Chọn ranh giới lịch sử để hiển thị</string>
+    <string name="map_overlay_flight_instruments">Đồng hồ bay</string>
+    <string name="map_overlay_flight_instruments_desc">Chỉ báo tư thế bay và chuyển hướng theo thời gian thực (kéo để đổi vị trí)</string>
+    <string name="map_overlay_flight_path">Vệt bay</string>
+    <string name="map_overlay_flight_path_desc">Ghi và hiển thị lịch sử vị trí máy bay</string>
+    <string name="map_overlay_flight_path_points">Đã ghi %d điểm</string>
+    <string name="map_overlay_flight_path_clear">Xóa vệt bay</string>
+    <string name="map_overlay_flight_path_start">Bắt đầu theo dõi</string>
+    <string name="map_overlay_flight_path_pause">Tạm dừng theo dõi</string>
+    <string name="map_overlay_flight_path_interval">Chu kỳ ghi</string>
+    <string name="map_overlay_flight_path_interval_desc">Ghi vị trí mỗi %d giây</string>
+    <string name="map_flight_path_start">Điểm bắt đầu</string>
+    <string name="map_flight_path_cleared">Đã xóa vệt bay</string>
+
+    <!-- Map Marker Management -->
+    <string name="map_search_markers_placeholder">Tìm kiếm điểm đánh dấu</string>
+    <string name="map_frequency_placeholder">118.50</string>
+    <string name="map_marker_manage">Quản lý</string>
+    <string name="map_show_airspace_button">Hiện vùng trời</string>
+    <string name="map_show_pattern_button">Hiện vòng lượn</string>
+    <string name="map_pattern_settings_title">Cài đặt vòng lượn</string>
+    <string name="map_pattern_settings_subtitle">Cấu hình vòng lượn sân bay cho điểm đánh dấu này</string>
+
+    <string name="map_marker_type">Loại</string>
+    <string name="map_marker_icao">ICAO</string>
+    <string name="map_marker_iata">IATA</string>
+    <string name="map_marker_map">Bản đồ</string>
+    <string name="map_filter_all_maps">Tất cả bản đồ</string>
+    <string name="map_marker_country">Quốc gia</string>
+    <string name="map_marker_region">Khu vực</string>
+    <string name="map_marker_timezone">Múi giờ</string>
+    <string name="map_marker_elevation">Độ cao</string>
+    <string name="map_marker_heading">Hướng</string>
+    <string name="map_marker_unit">Đơn vị</string>
+    <string name="map_marker_threat">Mối đe dọa</string>
+    <string name="map_marker_strength">Số lượng đơn vị</string>
+    <string name="map_marker_source">Nguồn</string>
+    <string name="map_marker_verified">Đã xác minh</string>
+    <string name="map_marker_verified_at">Thời điểm xác minh</string>
+    <string name="map_marker_tags">Nhãn</string>
+    <string name="map_marker_runways">Đường băng</string>
+    <string name="map_marker_frequencies">Tần số</string>
+    <string name="map_marker_elevation_m">%s m</string>
+    <string name="map_marker_labels_toggle">Hiện nhãn sân bay</string>
+    <string name="map_marker_labels_desc">Hiển thị tên sân bay và đường băng trên bản đồ</string>
+
+    <!-- Nearest Airports -->
+    <string name="nearest_airports_title">Sân bay gần nhất</string>
+    <string name="nearest_airports_count">%1$d sân bay</string>
+    <string name="nearest_airports_empty">Không tìm thấy sân bay nào trong khu vực hiện tại</string>
+    <string name="nearest_airports_distance_label">Cự ly:</string>
+    <string name="nearest_airports_bearing_label">Phương vị:</string>
+    <string name="nearest_airports_elevation">Độ cao: %1$dm (%2$dft)</string>
+    <string name="fab_cd_nearest_airports">Hiện danh sách sân bay gần nhất</string>
+    <string name="map_marker_hdg_format">HDG: %s</string>
+    <string name="map_marker_ils_format">ILS %s</string>
+    <string name="map_marker_lighting">Đèn chiếu sáng</string>
+    <string name="map_marker_verified_yes">có</string>
+    <string name="map_marker_verified_no">không</string>
+    <string name="map_marker_hdg_na">Không khả dụng</string>
+
+    <!-- Map Radial Menu -->
+    <string name="map_radial_menu_info">Thông tin</string>
+    <string name="map_radial_menu_edit">Chỉnh sửa</string>
+    <string name="map_radial_menu_navigate">Dẫn đường</string>
+    <string name="map_radial_menu_delete">Xóa</string>
+    <string name="map_label_degrees">%s°</string>
+    <string name="map_label_hdg_degrees">HDG %s°</string>
+    <string name="map_label_nm">%d NM</string>
+    <string name="map_radial_menu_scale">tỷ lệ</string>
+    <string name="map_radial_menu_alpha">độ mờ</string>
+    <string name="map_radial_menu_brush">Bút vẽ</string>
+    <string name="map_radial_menu_color">Màu</string>
+    <string name="map_radial_menu_eraser">Tẩy</string>
+
+    <!-- FAB Content Descriptions -->
+    <string name="fab_cd_center_on_position">Căn giữa theo vị trí</string>
+    <string name="fab_cd_add_military_symbol">Thêm ký hiệu quân sự</string>
+    <string name="fab_cd_markers_routes">Điểm đánh dấu &amp; lộ trình</string>
+    <string name="fab_cd_toggle_map_rotation">Bật/tắt xoay bản đồ</string>
+    <string name="fab_cd_toggle_rotation_gesture">Bật/tắt thao tác xoay bằng 2 ngón tay</string>
+    <string name="fab_cd_quick_tab_switch">Chuyển thẻ nhanh</string>
+    <string name="fab_cd_open_menu">Mở trình đơn</string>
+    <string name="fab_cd_reset_zoom">Đặt lại mức thu phóng</string>
+    <string name="fab_cd_file_list">Danh sách tệp</string>
+    <string name="fab_cd_menu">Trình đơn</string>
+
+    <string name="fab_positions_reset">Đã đặt lại vị trí nút nổi</string>
+    <string name="map_drawing_saved">Đã lưu các bản vẽ</string>
+    <string name="map_db_not_ready_retry">Cơ sở dữ liệu bản đồ chưa sẵn sàng — vui lòng chạm lần nữa để thử lại.</string>
+
+    <!-- Tactical Units -->
+    <string name="tactical_title">Đơn vị chiến thuật</string>
+    <string name="tactical_adjust_opacity">Điều chỉnh độ mờ</string>
+    <string name="tactical_delete_inactive">Xóa đơn vị không hoạt động</string>
+    <string name="tactical_delete_old">Xóa đơn vị cũ (&gt;1h)</string>
+    <string name="tactical_delete_all">Xóa tất cả đơn vị</string>
+    <string name="tactical_delete_all_confirm_title">Xóa tất cả đơn vị?</string>
+    <string name="tactical_delete_all_confirm_message">Thao tác này sẽ xóa tất cả đơn vị đang được theo dõi và lịch sử của chúng. Không thể hoàn tác.</string>
+    <string name="tactical_opacity_label">Độ mờ: %1$d%%</string>
+    <string name="tactical_live_only">Chỉ dữ liệu trực tiếp</string>
+    <string name="tactical_search_placeholder">Tìm kiếm theo tên hoặc nhóm...</string>
+    <string name="tactical_advanced_filters">Bộ lọc nâng cao</string>
+    <string name="tactical_entity_tracking">Theo dõi đối tượng</string>
+    <string name="tactical_receiving">Đang nhận dữ liệu đơn vị chiến thuật</string>
+    <string name="tactical_auto_sort">Tự động sắp xếp danh sách</string>
+    <string name="tactical_auto_sort_desc">Khi tắt, danh sách sẽ hiển thị theo thứ tự thêm vào thay vì được sắp xếp tự động.</string>
+    <string name="tactical_auto_sort_enabled">Đã bật tự động sắp xếp</string>
+    <string name="tactical_auto_sort_disabled">Đã tắt tự động sắp xếp</string>
+    <string name="tactical_tracking_disabled">Đã tắt theo dõi</string>
+    <string name="tactical_show_hidden_units">Hiện đơn vị đã ẩn</string>
+    <string name="tactical_hidden_units_visible">Đang hiển thị các đơn vị đã ẩn</string>
+    <string name="tactical_hidden_units_hidden">Không hiển thị đơn vị đã ẩn</string>
+    <string name="tactical_unhide_all_units">Hiện lại tất cả đơn vị</string>
+    <string name="tactical_unit_visibility_on_map">Hiển thị đơn vị trên bản đồ</string>
+    <string name="tactical_units_visible_on_map">Đang hiển thị đơn vị trên bản đồ</string>
+    <string name="tactical_units_visible_on_map_history">Đang hiển thị đơn vị trên bản đồ (hiển thị lịch sử)</string>
+    <string name="tactical_unit_visibility_on_map_history_tooltip">Khi tắt theo dõi đối tượng, bản đồ vẫn có thể hiển thị vị trí cũ/gần nhất của đơn vị.</string>
+    <string name="tactical_units_hidden_on_map">Đang ẩn đơn vị trên bản đồ</string>
+    <string name="tactical_map_update_interval">Chu kỳ cập nhật bản đồ</string>
+    <string name="tactical_map_update_explain">Thấp hơn = chuyển động mượt hơn, cao hơn = hiệu suất tốt hơn</string>
+    <string name="tactical_interval">Chu kỳ</string>
+    <string name="tactical_hide_after">Ẩn sau</string>
+    <string name="tactical_hide_after_format">%1$.0f phút</string>
+    <string name="tactical_active_units_label">Đơn vị đang hoạt động: %1$d</string>
+    <string name="tactical_coalition_neutral">Trung lập</string>
+    <string name="tactical_coalition_red">Đỏ</string>
+    <string name="tactical_coalition_blue">Xanh dương</string>
+    <string name="category_aircraft">Máy bay</string>
+    <string name="category_helicopter">Trực thăng</string>
+    <string name="category_heli">Trực thăng</string>
+    <string name="category_ground">Mặt đất</string>
+    <string name="category_ship">Tàu</string>
+    <string name="category_structure">Công trình</string>
+    <string name="category_weapon">Vũ khí</string>
+    <string name="coalition_neutral">Trung lập</string>
+    <string name="coalition_red">Đỏ</string>
+    <string name="coalition_blue">Xanh dương</string>
+    <string name="status_active">Đang hoạt động</string>
+    <string name="status_lost_contact">Mất liên lạc</string>
+    <string name="empty_no_units_found">Không tìm thấy đơn vị nào</string>
+    <string name="empty_start_datapad_hint">Khởi động DCS và bật DataPad để theo dõi đơn vị</string>
+    <string name="filter_title">Lọc đơn vị</string>
+    <string name="filter_show_active_only">Chỉ hiện đơn vị đang hoạt động</string>
+    <string name="filter_categories_title">Danh mục</string>
+    <string name="filter_coalitions_title">Phe</string>
+    <string name="filter_by_coalition">Lọc theo phe</string>
+    <string name="filter_by_category">Lọc theo danh mục</string>
+    <string name="filter_active_only">Chỉ đơn vị đang hoạt động</string>
+    <string name="clear_filters">Xóa bộ lọc</string>
+    <string name="done">Xong</string>
+    <string name="tactical_settings_title">Cài đặt điểm đánh dấu chiến thuật</string>
+    <string name="auto_highlight_title">Tự động làm nổi bật đơn vị</string>
+    <string name="auto_highlight_description">Tự động làm nổi bật đơn vị và hiển thị nhãn trên bản đồ</string>
+    <string name="auto_highlight_all">Làm nổi bật tất cả đơn vị</string>
+    <string name="auto_highlight_by_category">Làm nổi bật theo danh mục</string>
+    <string name="tactical_done">Xong</string>
+    <string name="unit_dist_label">Cự ly:</string>
+    <string name="unit_brg_label">Phương vị:</string>
+    <string name="unit_spd_label">Tốc độ:</string>
+    <string name="unit_last_seen_label">Phát hiện gần nhất:</string>
+    <string name="unit_group_label">Nhóm:</string>
+    <string name="coords_title">Tọa độ</string>
+    <string name="lat_label">Vĩ độ</string>
+    <string name="lon_label">Kinh độ</string>
+    <string name="alt_label">Độ cao</string>
+    <string name="na_label">Không có</string>
+    <string name="unit_health_label">Độ bền</string>
+    <string name="navigation_title">Dẫn đường</string>
+    <string name="heading_label">Hướng</string>
+    <string name="speed_label">Tốc độ</string>
+    <string name="distance_label">Khoảng cách</string>
+    <string name="bearing_label">Phương vị</string>
+    <string name="tracking_info_title">Thông tin theo dõi</string>
+    <string name="first_seen_label">Phát hiện lần đầu:</string>
+    <string name="last_seen_label">Phát hiện gần nhất:</string>
+    <string name="dcs_id_label">ID DCS:</string>
+    <string name="pilot_info_title">Thông tin phi công</string>
+    <string name="pilot_label">Phi công:</string>
+    <string name="center_on_map">Căn giữa trên bản đồ</string>
+    <string name="show_details">Chi tiết</string>
+    <string name="tactical_options">Tùy chọn</string>
+    <string name="tactical_time_seconds">%1$d giây trước</string>
+    <string name="tactical_time_minutes">%1$d phút trước</string>
+    <string name="tactical_time_hours">%1$d giờ trước</string>
+    <string name="tactical_time_unknown">Không xác định</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- SETUP WIZARD -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="setup_wizard_title">Thiết lập ban đầu</string>
+    <string name="setup_wizard_welcome">Chào mừng bạn đến với Interactive Checklists!</string>
+    <string name="setup_wizard_description">Thiết lập các cài đặt cần thiết để bắt đầu nhanh chóng.</string>
+    <string name="setup_wizard_get_started">Bắt đầu</string>
+    <string name="setup_wizard_skip">Bỏ qua</string>
+    <string name="setup_datapad_description">Bật tích hợp dữ liệu đo từ xa theo thời gian thực với DCS World</string>
+    <string name="setup_aircraft_title">Chọn máy bay</string>
+    <string name="setup_aircraft_description">Chọn danh sách kiểm tra của các máy bay để hiển thị trong thư viện của bạn</string>
+    <string name="setup_maps_title">Chọn bản đồ</string>
+    <string name="setup_maps_description">Chọn bản đồ chiến thuật để sử dụng</string>
+    <string name="settings_map_select_all">Chọn tất cả</string>
+    <string name="settings_map_select_none">Bỏ chọn tất cả</string>
+    <string name="settings_run_setup_wizard">Chạy trình thiết lập ban đầu</string>
+    <string name="settings_run_setup_wizard_description">Thiết lập lại máy bay, bản đồ và các cài đặt ban đầu khác</string>
+    <string name="setup_tactical_tracking_title">Theo dõi đơn vị chiến thuật</string>
+    <string name="setup_tactical_tracking_description">Theo dõi và hiển thị máy bay cùng đơn vị mặt đất lân cận trên bản đồ</string>
+    <string name="setup_configure_datapad">Cấu hình DataPad</string>
+
+</resources>
