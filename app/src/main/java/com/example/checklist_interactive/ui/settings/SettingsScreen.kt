@@ -998,6 +998,7 @@ fun SettingsScreen(
                             "de" to stringResource(R.string.language_german),
                             "es" to stringResource(R.string.language_spanish),
                             "zh-CN" to stringResource(R.string.language_simplified_chinese),
+                            "vi" to stringResource(R.string.language_vietnamese),
                         )
                         var expandedLang by remember { mutableStateOf(false) }
                         var selectedLang by remember { mutableStateOf(prefsManager.getAppLanguage()) }
