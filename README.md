@@ -94,7 +94,7 @@ Runway heading–based approach visualization and real-time map updates enable e
 ## Features
 
 - **Unified File System:** Manage files from bundled assets and internal storage in a single hierarchical view.
-- **Multilanguage Support:** The app supports English, Spanish and German. You can switch the language in the Settings menu. All UI text is available in English.
+- **Multilanguage Support:** The app supports English, German, Spanish, Simplified Chinese and Vietnamese. You can switch the language in the Settings menu. All UI text is available in English.
 - **Multi-Tab System:** Open multiple documents (MD/PDF) with a scrollable tab bar, quick tab switcher, swipe navigation, and tab persistence.
 - **PDF Viewer:** PDF viewer with annotations (draw/highlight/erase), pinch-to-zoom, page snapping, and color inversion.
 - **Interactive Markdown Checklists:** Stateful checkboxes and collapsible sections for interactive checklists.

@@ -25,6 +25,7 @@
 ### 翻译
 - **Ferinjoque** — 西班牙语翻译支持 — [https://github.com/Ferinjoque](https://github.com/Ferinjoque) (2025-12-23)
 - **Dawn3901** — 简体中文翻译支持 — [https://github.com/Dawn3901](https://github.com/Dawn3901) (2025-12-26)
+- **khac88** — 越南语翻译支持 — [https://github.com/khac88](https://github.com/khac88) (2026-12-02)
 
 ### 开发
 - _暂无_

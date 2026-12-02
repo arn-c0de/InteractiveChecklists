@@ -36,6 +36,7 @@ All contributions are currently **unpaid and voluntary**. This is a **non-commer
 
 * **Ferinjoque** — Spanish language support — [https://github.com/Ferinjoque](https://github.com/Ferinjoque) (2025-12-23)
 * **Dawn3901** — Simplified Chinese language support — [https://github.com/Dawn3901](https://github.com/Dawn3901) (2025-12-26)
+* **khac88** — Vietnamese language support — [https://github.com/khac88](https://github.com/khac88) (2026-12-02)
 
 ### Development
 
