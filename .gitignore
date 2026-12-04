@@ -41,4 +41,5 @@ __pycache__/
 # MapDatabaseTools - Downloaded Leaflet assets
 scripts/MapDatabaseTools/leaflet/
 
-
+# Local MapDatabaseTools device identity
+/scripts/MapDatabaseTools/ecdh_device.json
