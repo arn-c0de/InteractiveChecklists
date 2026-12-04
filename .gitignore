@@ -49,4 +49,5 @@ scripts/DCS-SCRIPTS-FOLDER-Experimental/security_audit.key
 scripts/DCS-SCRIPTS-FOLDER-Experimental/authorized_devices.json
 scripts/DCS-SCRIPTS-FOLDER-Experimental/ip_blacklist.json
 
-
+# Local MapDatabaseTools device identity
+/scripts/MapDatabaseTools/ecdh_device.json
