@@ -55,6 +55,7 @@ All contributions are currently **unpaid and voluntary**. This is a **non-commer
 *Project documentation, guides, and references.*
 
 * **drkaio7** — document maintainer — [https://github.com/drkaio7](https://github.com/drkaio7) (2026-01-19)
+* **NginxL** — Translation and terminology guide — [https://github.com/NginxL](https://github.com/NginxL) (2026-12-05)
 
 ### DevOps & Infrastructure
 

@@ -5,6 +5,7 @@ Last Updated: 2026.01.19
 ---
 ## [1.0.26] - 2026-01-31
 - Internationalization: Added Vietnamese translation (vi) — thanks @khac88 (#35).
+- Documentation: Added translation and aviation terminology guide — thanks @NginxL (#36).
 
 
 All relevant changes are summarized here by version.

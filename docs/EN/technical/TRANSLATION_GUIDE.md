@@ -12,12 +12,14 @@ general contribution guide and the tracking issue [#11](https://github.com/arn-c
 4. Preserve placeholders and formatting exactly, including `%1$s`, `%1$d`, `%2$.1f`, `%%`,
    HTML tags, and escaped characters. Reorder numbered placeholders only when the language
    requires it, while keeping the same numbers.
-5. Leave strings marked `translatable="false"` unchanged. Product names, protocol names,
+5. If a string is marked `translatable="false"`, leave it unchanged. Product names, protocol names,
    acronyms and some DCS-specific terms may intentionally remain in English.
 6. Add the language to the `languages` list in
    `app/src/main/java/com/example/checklist_interactive/ui/settings/SettingsScreen.kt`.
    Use the same language code as `PreferencesManager` (for example, `zh-CN` for the existing
-   `values-zh-rCN` resources), and add its language-name string to the resources.
+   `values-zh-rCN` resources). Add a `language_<name>` string to `values/strings.xml`
+   and translate it in every existing locale (`values-de`, `values-es`, `values-vi`,
+   `values-zh-rCN`) so the language selector is fully localized.
 
 Android can select the resource directory automatically, but the settings list is what lets a
 user choose the language explicitly inside the app.
@@ -70,6 +72,9 @@ Replace `fr` with the locale being checked. The checker reports missing, obsolet
 potentially untranslated strings. For a complete pack, aim for no missing or empty strings before
 requesting review.
 
+The checker uses the resource folder suffix, so region-qualified locales are written as
+`zh-rCN` / `zh-rTW` here, while the app settings use `zh-CN` / `zh-TW`.
+
 Then run the usual Android checks when the local SDK is available:
 
 ```bash
@@ -82,7 +87,7 @@ Screenshots are helpful but not required for a translation-only PR.
 
 ## 4. Documentation translations
 
-The rider/contributor documentation under `docs/` is separate from Android strings. Translate a
+The project documentation under `docs/` is separate from Android strings. Translate a
 complete page only when it can be maintained; add the page to the appropriate navigation file
 (`docs/docnavigation.md` and, for English pages, `docs/EN/docnavigation.md`). Do not mix a partial
 documentation translation into an unrelated string-resource PR.

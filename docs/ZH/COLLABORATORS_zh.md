@@ -30,6 +30,10 @@
 ### 开发
 - _暂无_
 
+### 文档
+- **drkaio7** — 文档维护 — [https://github.com/drkaio7](https://github.com/drkaio7) (2026-01-19)
+- **NginxL** — 翻译与术语指南 — [https://github.com/NginxL](https://github.com/NginxL) (2026-12-05)
+
 ### 运维与基础设施
 - _暂无_
 
