@@ -95,6 +95,10 @@ docs: clarify checklist export format
 chore(deps): bump Jetpack Compose BOM to 2025.x.x
 ```
 
+## 🌍 Translations
+
+Before adding a language pack or translating documentation, read the [Translation and terminology guide](docs/EN/technical/TRANSLATION_GUIDE.md). It covers locale folders, placeholder preservation, the in-app language selector, validation, and aviation terminology.
+
 ## 💡 Ways to Contribute
 
 ### 1. 🐛 Report a Bug

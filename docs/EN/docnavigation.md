@@ -38,6 +38,10 @@
 - [Secure Fingerprinting](technical/SECURE_FINGERPRINTING.md)
 - [Entity Tracking (README)](technical/README_ENTITY_TRACKING.md)
 
+## 🌐 Localization
+
+- [Translation and terminology guide](technical/TRANSLATION_GUIDE.md)
+
 ## 📋 Planning & Roadmap
 
 - [Project Roadmap](planning/roadmap.md)
