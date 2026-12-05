@@ -205,7 +205,16 @@ All contributions are currently **unpaid and voluntary**. This is a **non-commer
 
 Thanks to all contributors and to the Jetpack Compose and Android open-source ecosystems used in this project.
 
-[![Contributors](https://contrib.rocks/image?repo=arn-c0de/InteractiveChecklists)](https://github.com/arn-c0de/InteractiveChecklists/graphs/contributors)
+<p>
+<a href="https://github.com/arn-c0de" title="arn-c0de"><img src="https://github.com/arn-c0de.png?size=80" alt="arn-c0de" width="56" height="56" /></a>
+<a href="https://github.com/Ferinjoque" title="Ferinjoque"><img src="https://github.com/Ferinjoque.png?size=80" alt="Ferinjoque" width="56" height="56" /></a>
+<a href="https://github.com/Dawn3901" title="Dawn3901"><img src="https://github.com/Dawn3901.png?size=80" alt="Dawn3901" width="56" height="56" /></a>
+<a href="https://github.com/drkaio7" title="drkaio7"><img src="https://github.com/drkaio7.png?size=80" alt="drkaio7" width="56" height="56" /></a>
+<a href="https://github.com/khac88" title="khac88"><img src="https://github.com/khac88.png?size=80" alt="khac88" width="56" height="56" /></a>
+<a href="https://github.com/NginxL" title="NginxL"><img src="https://github.com/NginxL.png?size=80" alt="NginxL" width="56" height="56" /></a>
+</p>
+
+See [COLLABORATORS.md](COLLABORATORS.md) for everyone's role, or the [GitHub contributors graph](https://github.com/arn-c0de/InteractiveChecklists/graphs/contributors).
 
 ## License
 
@@ -213,7 +222,7 @@ This project is licensed under CC BY-NC-SA 4.0. See [LICENSE](LICENSE).
 
 
 > ---
-> App Version: v1.0.25
-> Last Updated: 2026-01-18
+> App Version: v1.0.26
+> Last Updated: 2026-12-05
 > ---
 
