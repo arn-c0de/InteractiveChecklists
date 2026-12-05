@@ -6,6 +6,12 @@
 
 ---
 
+## 🚀 Guides
+
+- [DataPad Quick Start (Server + App Setup)](guides/QUICKSTART_DATAPAD.md)
+- [Developer Setup](guides/DEVELOPER_SETUP.md)
+- [Screenshot Gallery](SCREENSHOTS.md)
+
 ## 🗂️ Features
 
 - [Checklist Feature](features/CHECKLIST_FEATURE.md)
@@ -25,7 +31,7 @@
 - [2-Way DataPad Phase 2](technical/2way-datapad-phase2-implement.md)
 - [AES-GCM Encryption](technical/AES_GCM_ENCRYPTION.md)
 - [Data Flow Analysis (DCS → Android)](technical/DATA_FLOW_ANALYSIS.md)
-- [Aviation Maps](technical/AVIATION_MAP.md)
+- [Aviation Maps](technical/AVIATION_MAPS.md)
 - [DCS Export API Reference](technical/DCS_EXPORT_API.md)
 - [ECDH Usage Guide](technical/ECDH_USAGE_GUIDE.md)
 - [FAB Overlay System](technical/FAB_OVERLAY_SYSTEM.md)

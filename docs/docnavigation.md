@@ -5,6 +5,12 @@
 
 ---
 
+## 🚀 Guides
+
+- [DataPad Quick Start (Server + App Setup)](EN/guides/QUICKSTART_DATAPAD.md)
+- [Developer Setup](EN/guides/DEVELOPER_SETUP.md)
+- [Screenshot Gallery](EN/SCREENSHOTS.md)
+
 ## 🗂️ Features
 
 - [Checklist Feature](EN/features/CHECKLIST_FEATURE.md)
