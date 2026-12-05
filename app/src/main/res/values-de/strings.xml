@@ -730,7 +730,6 @@
     <!-- LANGUAGE -->
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
     <string name="settings_language_label">Sprache</string>
-    <string name="settings_language_restart_message">Sprache gespeichert. Bitte starten Sie die App neu, damit die Änderung wirksam wird.</string>
 
     
     
@@ -1307,9 +1306,11 @@
     <string name="clipboard_sources_json_label">Sources JSON</string>
     <string name="clipboard_contributors_json_label">Contributors JSON</string>
     <string name="settings_font_size">%1$d sp</string>
-    <string name="language_english">English</string>
-    <string name="language_german">German</string>
-    <string name="language_spanish">Español</string>
+    <string name="language_english">Englisch</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_spanish">Spanisch</string>
+    <string name="language_simplified_chinese">Vereinfachtes Chinesisch</string>
+    <string name="language_vietnamese">Vietnamesisch</string>
     <string name="dialog_name">Name</string>
     <string name="greeting_default_name">Android</string>
     <string name="datapad_pilot">Pilot</string>

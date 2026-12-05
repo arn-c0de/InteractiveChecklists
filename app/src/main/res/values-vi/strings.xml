@@ -708,7 +708,6 @@
     <string name="language_spanish">Tiếng Tây Ban Nha</string>
     <string name="language_simplified_chinese">Tiếng Trung giản thể</string>
     <string name="language_vietnamese">Tiếng Việt</string>
-    <string name="settings_language_restart_message">Đã lưu ngôn ngữ. Vui lòng khởi động lại ứng dụng để áp dụng thay đổi.</string>
 
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
     <!-- CONTENT DESCRIPTIONS (Accessibility) -->

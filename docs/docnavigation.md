@@ -30,7 +30,6 @@
 - [Map Filtering](EN/technical/MAP_FILTERING.md)
 - [Map Navigation Architecture](EN/technical/MAP_NAVIGATION_ARCHITECTURE.md)
 - [Maps Infos](EN/technical/Maps-Infos.md)
-- [PDF Parser Migration](EN/technical/PDF_PARSER_MIGRATION.md)
 - [Entity Tracking (README)](EN/technical/README_ENTITY_TRACKING.md)
 - [Route System](EN/technical/ROUTE_SYSTEM.md)
 - [Secure Fingerprinting](EN/technical/SECURE_FINGERPRINTING.md)
