@@ -72,6 +72,6 @@ device_fp = hmac.new(fp_key, device_id.encode('utf-8'), hashlib.sha256).hexdiges
 - OWASP: Don't use fast hashes for sensitive data
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

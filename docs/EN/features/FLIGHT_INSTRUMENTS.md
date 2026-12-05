@@ -178,6 +178,6 @@ fun NewInstrument(
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

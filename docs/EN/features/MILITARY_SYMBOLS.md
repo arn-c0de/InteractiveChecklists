@@ -145,6 +145,6 @@ Additional symbols can be added by converting NATO APP-6 SVGs to Android Vector 
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

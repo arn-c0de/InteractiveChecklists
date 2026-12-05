@@ -307,6 +307,6 @@ If you have a specific device you'd like us to test, please reach out with:
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

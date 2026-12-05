@@ -55,6 +55,6 @@ See [ECDH Usage Guide](ECDH_USAGE_GUIDE.md) for detailed migration instructions.
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

@@ -153,6 +153,6 @@ A default `file_tags.json` is included in the app assets (`app/src/main/assets/f
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

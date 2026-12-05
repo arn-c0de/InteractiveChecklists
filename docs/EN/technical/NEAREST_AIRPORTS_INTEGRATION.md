@@ -290,6 +290,6 @@ This feature was developed for the Interactive Checklists project and uses:
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

@@ -130,6 +130,6 @@ Just run `install.bat` again to update all dependencies to the latest versions.
 - Never bind to `0.0.0.0` unless you understand the security implications
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026-01-18
 ---

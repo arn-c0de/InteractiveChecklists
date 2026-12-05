@@ -40,6 +40,6 @@ Stay in 2D but enhance altitude perception using vertical lines from ground to a
 
 
 ---
-App Version: v1.0.25
+App Version: v1.0.26
 Last Updated: 2026.01.19
 ---

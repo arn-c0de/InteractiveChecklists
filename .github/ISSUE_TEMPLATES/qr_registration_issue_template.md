@@ -10,7 +10,7 @@ assignees: ''
 One-line description of the problem (e.g. "QR scan accepted but registration fails with `sendto failed: EPERM` on Android").
 
 ## Environment
-- App version / build: (e.g. v1.0.25)
+- App version / build: (e.g. v1.0.26)
 - Android device: (manufacturer, model)
 - Android OS version: (e.g. 13)
 - Server OS: (Windows 10/11, Linux)
