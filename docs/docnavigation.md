@@ -42,6 +42,7 @@
 
 ## 🌐 Localization
 
+- [Translation and terminology guide](EN/technical/TRANSLATION_GUIDE.md)
 - [English Navigation](EN/docnavigation.md)
 - [Chinese README](ZH/README_zh.md)
 - [Chinese Documentation Navigation](ZH/docnavigation_zh.md)
